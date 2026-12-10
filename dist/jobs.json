@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:39:43.820363+00:00",
+  "updated_at": "2026-12-10T19:43:28.607932+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,13 +14,13 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 11,
-    "fresh_48h": 8,
+    "total": 12,
+    "fresh_48h": 9,
     "remote": 1,
     "by_lane": {
       "A": 4,
       "B": 3,
-      "C": 3,
+      "C": 4,
       "D": 1
     }
   },
@@ -30,7 +30,7 @@
       "title": "Software Engineer - Spark (APAC)",
       "company": "Supabase",
       "location": "Remote, APAC",
-      "posted": "8 hours ago",
+      "posted": "9 hours ago",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -54,7 +54,7 @@
       "title": "Test Engineer",
       "company": "Texas Instruments",
       "location": "Bengaluru, Karnataka, India",
-      "posted": "today",
+      "posted": "3 days ago",
       "band": "Realistic",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
@@ -74,16 +74,16 @@
       ]
     },
     {
-      "uid": "538cbc2f",
-      "title": "Machine Learning Engineer",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "posted": "today",
+      "uid": "8e3c6403",
+      "title": "Software Developer Engineer",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "posted": "5 days ago",
       "band": "Realistic",
-      "resume_tag": "Resume C",
-      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
-      "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171719-1",
-      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (ChurnGuard ML + Medallion Lakehouse ETL)",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352946",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
       "repos": [
         {
           "name": "SignalScout",
@@ -154,8 +154,8 @@
       "location": "Remote, APAC",
       "loc_tier": "Global Remote",
       "is_remote": true,
-      "posted": "8 hours ago",
-      "age_hours": 8.9500788475,
+      "posted": "9 hours ago",
+      "age_hours": 9.008912466111111,
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -277,7 +277,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "yesterday",
-      "age_hours": 32.93007679,
+      "age_hours": 32.990929496944446,
       "band": "Stretch",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
@@ -377,6 +377,38 @@
       "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (Medallion Lakehouse ETL + SQL Warehouse DQ Monitor)",
       "matched_keywords": [
         "data engineer"
+      ],
+      "repos": [
+        {
+          "name": "Medallion Lakehouse ETL",
+          "slug": "medallion-lakehouse-etl",
+          "url": "https://github.com/yashsudheerdixit/medallion-lakehouse-etl"
+        },
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        }
+      ]
+    },
+    {
+      "uid": "5d71df8d",
+      "title": "Data platform Engineer- Java, Scala ,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "band": "Stretch",
+      "resume_tag": "Resume C",
+      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
+      "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W",
+      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (Medallion Lakehouse ETL + SQL Warehouse DQ Monitor)",
+      "matched_keywords": [
+        "data engineer",
+        "data engineering",
+        "data platform"
       ],
       "repos": [
         {
