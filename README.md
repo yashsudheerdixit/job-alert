@@ -28,7 +28,7 @@ Every matched job is automatically tagged with the exact PDF resume to upload an
 | **Resume A** | Full-Stack, AI, SDE, Backend, Frontend, GenAI/LLM/RAG, Forward Deployed | `yash_dixit_master_a_fullstack_ai_sde_resume.pdf` | SignalScout, HybridRAG Bench, NightReel |
 | **Resume B** | QA, SDET, Playwright, IT Apprentice, NATS, GET, Linux, DevOps/SRE, Cloud, SOC | `yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf` | Sentinel QE, SQL Warehouse DQ Monitor |
 | **Resume C** | Data Engineer, Analytics/BI Engineer, ML Engineer, MLOps, PySpark, SQL, ETL | `yash_dixit_master_c_data_ml_resume.pdf` | Medallion Lakehouse ETL, SQL Warehouse DQ Monitor, ChurnGuard ML |
-| **Resume D** | Presales, Solutions Engineer/Consultant, GTM Engineer, Implementation, TAM, Dev Support | `yash_dixit_master_d_presales_gtm_solutions_resume.pdf` | SignalScout, HybridRAG Bench |
+| **Resume D** | Presales, Solutions Engineer/Consultant, GTM Engineer, Implementation, TAM, Dev Support | `yash_dixit_hcltech_presales_resume.pdf` | SignalScout, HybridRAG Bench |
 
 ---
 

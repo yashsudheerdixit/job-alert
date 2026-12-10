@@ -19,7 +19,7 @@ jobs:
       - name: Scan all eligible companies and build static dashboard
         run: |
           python3 job_alert.py setup --role 1,2,3,4 --exp fresher --loc "india, remote" --college "G.H. Raisoni College of Engineering" --companies all --background no --no-open
-          python3 job_alert.py today --all --days 14 --no-open
+          python3 job_alert.py today --all --days 7 --no-open
           python3 job_alert.py publish --build-only --out dist
 
       - name: Deploy updated dashboard to Netlify

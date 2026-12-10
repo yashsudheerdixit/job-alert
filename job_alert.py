@@ -69,6 +69,7 @@ DATA_DIR = os.environ.get("JOB_ALERT_HOME") or os.path.join(os.path.expanduser("
 CONFIG_PATH = os.path.join(DATA_DIR, "config.json")
 STATE_PATH = os.path.join(DATA_DIR, "state.json")
 RESULTS_HTML = os.path.join(DATA_DIR, "results.html")
+RESULTS_JSON = os.path.join(DATA_DIR, "jobs.json")
 ALERTS_HTML = os.path.join(DATA_DIR, "alerts.html")
 LOG_PATH = os.path.join(DATA_DIR, "log.txt")
 REMOTE_DIRECTORY = os.path.join(DATA_DIR, "companies.remote.json")
@@ -94,11 +95,13 @@ DEFAULT_CONFIG = {
 # --------------------------------------------------------------------------- #
 USER_PROFILE = {
     "name": "Yash Sudheer Dixit",
-    "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering, Nagpur (Graduated June 2026, 7.26 CGPA / 65.1%)",
+    "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
     "graduation_year": 2026,
     "cgpa": 7.26,
     "percent": 65.1,
-    "experience": "0-1 years (Fresher / New Grad / NATS Eligible; 6-month Full Stack Developer Internship at SS Infotech Pvt. Ltd)",
+    "location": "Chandrapur, Maharashtra, India (Open to Remote & Relocation)",
+    "experience": "0-1 yr (Immediate Joiner, NATS Eligible; Full Stack Dev Intern at SS Infotech Pvt. Ltd, Dec 2025 - May 2026)",
+    "credentials": "McKinsey Forward Program, ICCCNet 2026 Presenter (Brain Box), Team Captain @ Capgemini AgentifAI Buildathon",
     "college": "G.H. Raisoni College of Engineering",
     "github": "https://github.com/yashsudheerdixit",
 }
@@ -223,7 +226,7 @@ LANES = {
         "tag": "Resume D",
         "pill_label": "Resume D (Presales/GTM)",
         "full_label": "Resume D: Presales / GTM / Solutions",
-        "pdf": "yash_dixit_master_d_presales_gtm_solutions_resume.pdf",
+        "pdf": "yash_dixit_hcltech_presales_resume.pdf",
         "linkedin_role": "solutions engineer",
         "primary_keywords": [
             "presales", "pre-sales", "solutions engineer", "solution engineer",
@@ -1102,6 +1105,61 @@ LOC_TIER_LABELS = {
 }
 
 
+STRETCH_COMPANIES = {
+    "openai", "anthropic", "google", "nvidia", "databricks", "stripe", "palantir",
+    "snowflake", "plaid", "figma", "discord", "airbnb", "doordash", "rubrik",
+    "coinbase", "salesforce", "adobe", "visa", "mastercard", "jpmorganchase",
+    "morganstanley", "towerresearchcapital", "perplexity", "cohere",
+}
+
+
+def classify_band(company_name, title, lane):
+    cn = norm_name(company_name or "")
+    t = (title or "").lower()
+    if lane == "B" or any(k in t for k in ("apprentice", "nats", "trainee", "qa", "quality", "test", "support", "data analyst", "bi ", "data center", "technician")):
+        return "Safe" if cn not in STRETCH_COMPANIES else "Realistic"
+    if cn in STRETCH_COMPANIES or (cn == "amazon" and any(k in t for k in ("software dev", "sde", "applied ai", "ml"))):
+        return "Stretch"
+    return "Realistic"
+
+
+def why_you_fit(job):
+    repos = job.get("repos") or []
+    repo_names = " + ".join(r["name"] for r in repos[:2])
+    lane = job.get("lane", "A")
+    if lane == "A":
+        return f"6-mo SS Infotech Full-Stack internship + {repo_names}"
+    if lane == "B":
+        return f"Automated testing, SQL DQ & Linux/K3s projects ({repo_names})"
+    if lane == "C":
+        return f"PySpark/SQL pipelines, DQ & ML serving ({repo_names})"
+    return f"AI/RAG demos + Capgemini Buildathon leadership ({repo_names})"
+
+
+def top5_apply_first(jobs):
+    """Build balanced Top 5 queue: 1 Stretch + 2 Realistic + 2 Safe (prioritizing fresh/location)."""
+    ordered = sorted(jobs, key=job_sort_key)
+    quotas = {"Stretch": 1, "Realistic": 2, "Safe": 2}
+    picked, picked_ids = [], set()
+    for band in ("Stretch", "Realistic", "Safe"):
+        need = quotas[band]
+        for j in ordered:
+            if len([x for x in picked if x.get("band") == band]) >= need:
+                break
+            uid = j.get("uid") or j["id"]
+            if j.get("band") == band and uid not in picked_ids:
+                picked.append(j)
+                picked_ids.add(uid)
+    for j in ordered:
+        if len(picked) >= 5:
+            break
+        uid = j.get("uid") or j["id"]
+        if uid not in picked_ids:
+            picked.append(j)
+            picked_ids.add(uid)
+    return picked[:5]
+
+
 def apply_classification(job, company_name="", text="", force_lane=None):
     if company_name:
         job["company"] = company_name
@@ -1125,6 +1183,8 @@ def apply_classification(job, company_name="", text="", force_lane=None):
     job["loc_rank"] = rank
     job["loc_tier_label"] = LOC_TIER_LABELS.get(rank, "Other")
     job["is_remote"] = rank in (0, 1)
+    job["band"] = classify_band(comp, job.get("title", ""), job["lane"])
+    job["why_you_fit"] = why_you_fit(job)
     return job
 
 
@@ -2171,16 +2231,20 @@ def _job_html(j, profile, company_name="", prio_idx=0):
         tags += f'<span class="{cls}">asks for {j["min_years"]}+ yrs</span>'
     if matched_kw:
         tags += f'<span class="tag fit">Fit: {e(", ".join(matched_kw[:3]))}</span>'
+    band = j.get("band") or classify_band(comp, j.get("title", ""), lane)
+    band_cls = "y" if band == "Stretch" else ("fit" if band == "Realistic" else "")
+    tags += f'<span class="tag {band_cls}">Band: {e(band)}</span>'
     tags += f'<span class="tag jid" title="Job ID">ID: {e(uid)}</span>'
 
     repo_links = " &middot; ".join(
         f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["name"])}</a>'
         for r in repos[:2]
     )
+    fit_hook = j.get("why_you_fit") or why_you_fit(j)
     is_fresh = "1" if (j.get("age_h") is not None and j["age_h"] <= 48) else "0"
     age_num = f"{j['age_h']:.2f}" if j.get("age_h") is not None else "99999"
     search_blob = " ".join([
-        j.get("title", ""), comp, j.get("location", ""), rtag, rpdf, uid,
+        j.get("title", ""), comp, j.get("location", ""), rtag, rpdf, uid, band,
         " ".join(matched_kw), " ".join(r["name"] for r in repos[:2]),
     ]).lower()
 
@@ -2189,7 +2253,7 @@ def _job_html(j, profile, company_name="", prio_idx=0):
         f'data-remote="{"1" if j.get("is_remote") else "0"}" data-fresh="{is_fresh}" '
         f'data-prio="{prio_idx}" data-age="{age_num}" data-search="{e(search_blob)}">'
         f'<div class="t"><span>{e(j["title"])}</span>{tags}</div>'
-        f'<div class="meta"><span>{e(j["location"] or "Location not shown")}</span></div>'
+        f'<div class="meta"><span>{e(j["location"] or "Location not shown")}</span> &middot; <span>Why you fit: {e(fit_hook)}</span></div>'
         f'<div class="resume-row">'
         f'<span class="lane-badge lane-{e(lane)}">{e(rtag)} <code>{e(rpdf)}</code></span>'
         f'</div>'
@@ -2243,6 +2307,7 @@ def write_results_html(path, heading, subtitle, blocks, profile):
         f"<div class='profile-links'>"
         f"<a href='{e(profile.get('github') or USER_PROFILE['github'])}' target='_blank' rel='noopener'>GitHub</a>"
         f"<a href='https://nats.education.gov.in/' target='_blank' rel='noopener'>NATS 2.0 Portal</a>"
+        f"<a href='jobs.json' target='_blank' rel='noopener'>JSON Feed (Gemini)</a>"
         f"<a href='alerts.html'>Alerts Feed</a>"
         f"</div></div>",
         f"<div class='kpis'>"
@@ -2275,8 +2340,22 @@ def write_results_html(path, heading, subtitle, blocks, profile):
         f"<button type='button' class='pill portals' data-filter='portals'>Direct Portals <span class='cnt'>({portals_count})</span></button>"
         f"<span class='vis-count' id='vis-count'></span>"
         f"</div></div>",
-        f"<div id='sections-wrap'>",
     ]
+    top5 = top5_apply_first(all_jobs)
+    if top5:
+        parts.append("<section><h2>Top 5 &ldquo;Apply First&rdquo; Queue <small>Balanced Quota: 1 Stretch + 2 Realistic + 2 Safe</small></h2>")
+        for idx_t, tj in enumerate(top5):
+            parts.append(
+                f"<div class='job'><div class='t'><span>{idx_t + 1}. {e(tj.get('company', ''))} &mdash; {e(tj['title'])}</span>"
+                f"<span class='tag'>{e(age_label(tj))}</span>"
+                f"<span class='tag tier'>{e(tj.get('band', 'Realistic'))}</span>"
+                f"<span class='lane-badge lane-{e(tj.get('lane', 'A'))}'>{e(tj.get('resume_tag', 'Resume A'))} <code>{e(tj.get('resume_pdf', ''))}</code></span>"
+                f"</div><div class='meta'><span>{e(tj.get('location') or 'Location not shown')}</span> &middot; "
+                f"<span>{e(tj.get('why_you_fit') or '')}</span></div>"
+                f"<div class='actions'><a class='b apply' href='{e(tj['url'])}' target='_blank' rel='noopener'>Apply Now</a></div></div>"
+            )
+        parts.append("</section>")
+    parts.append("<div id='sections-wrap'>")
     prio_counter = 0
     for idx, b in enumerate(with_jobs):
         comp = b.get("company") or b["name"]
@@ -2321,6 +2400,41 @@ def write_results_html(path, heading, subtitle, blocks, profile):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write("".join(parts))
+    if path == RESULTS_HTML:
+        feed = {
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "candidate": USER_PROFILE,
+            "summary": subtitle,
+            "counts": {
+                "total": len(all_jobs),
+                "fresh_48h": fresh_count,
+                "remote": remote_count,
+                "by_lane": lane_counts,
+            },
+            "top5_apply_first": [
+                {
+                    "uid": j.get("uid"), "title": j.get("title"), "company": j.get("company"),
+                    "location": j.get("location"), "posted": age_label(j), "band": j.get("band"),
+                    "resume_tag": j.get("resume_tag"), "resume_pdf": j.get("resume_pdf"),
+                    "apply_url": j.get("url"), "why_you_fit": j.get("why_you_fit"),
+                    "repos": j.get("repos"),
+                }
+                for j in top5
+            ],
+            "jobs": [
+                {
+                    "uid": j.get("uid"), "title": j.get("title"), "company": j.get("company"),
+                    "location": j.get("location"), "loc_tier": j.get("loc_tier_label"),
+                    "is_remote": bool(j.get("is_remote")), "posted": age_label(j),
+                    "age_hours": j.get("age_h"), "band": j.get("band"),
+                    "resume_tag": j.get("resume_tag"), "resume_pdf": j.get("resume_pdf"),
+                    "apply_url": j.get("url"), "why_you_fit": j.get("why_you_fit"),
+                    "matched_keywords": j.get("matched_keywords"), "repos": j.get("repos"),
+                }
+                for j in sorted(all_jobs, key=job_sort_key)
+            ],
+        }
+        save_json(RESULTS_JSON, feed)
 
 
 def write_alerts_html(state, profile):
@@ -2587,11 +2701,14 @@ def cmd_publish(args, cfg):
     shutil.copy2(RESULTS_HTML, os.path.join(out_dir, "index.html"))
     shutil.copy2(RESULTS_HTML, os.path.join(out_dir, "results.html"))
     shutil.copy2(ALERTS_HTML, os.path.join(out_dir, "alerts.html"))
-    save_json(os.path.join(out_dir, "jobs.json"), {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "known_jobs_count": len(state.get("known_jobs") or {}),
-        "alerts_count": len(state.get("alerts") or []),
-    })
+    if os.path.exists(RESULTS_JSON):
+        shutil.copy2(RESULTS_JSON, os.path.join(out_dir, "jobs.json"))
+    else:
+        save_json(os.path.join(out_dir, "jobs.json"), {
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "known_jobs_count": len(state.get("known_jobs") or {}),
+            "alerts_count": len(state.get("alerts") or []),
+        })
     print(f"Built static dashboard in {out_dir}")
     if getattr(args, "build_only", False):
         return
