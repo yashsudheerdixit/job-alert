@@ -23,9 +23,12 @@ jobs:
           python3 job_alert.py publish --build-only --out dist
 
       - name: Deploy updated dashboard to Netlify
-        if: ${{ secrets.NETLIFY_AUTH_TOKEN != '' && secrets.NETLIFY_SITE_ID != '' }}
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
         run: |
-          npx -y netlify-cli deploy --prod --dir=dist --site="$NETLIFY_SITE_ID"
+          if [ -n "${NETLIFY_AUTH_TOKEN:-}" ] && [ -n "${NETLIFY_SITE_ID:-}" ]; then
+            npx -y netlify-cli deploy --prod --dir=dist --site="$NETLIFY_SITE_ID"
+          else
+            echo "Skipping Netlify deploy (add NETLIFY_AUTH_TOKEN secret in repo settings to enable)."
+          fi
