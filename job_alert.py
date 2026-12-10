@@ -227,7 +227,7 @@ LANES = {
         "tag": "Resume D",
         "pill_label": "Resume D (Presales/GTM)",
         "full_label": "Resume D: Presales / GTM / Solutions",
-        "pdf": "yash_dixit_hcltech_presales_resume.pdf",
+        "pdf": "yash_dixit_master_d_presales_gtm_solutions_resume.pdf",
         "linkedin_role": "solutions engineer",
         "primary_keywords": [
             "presales", "pre-sales", "solutions engineer", "solution engineer",
@@ -1184,9 +1184,14 @@ def top5_apply_first(jobs):
     quotas = {"Stretch": 1, "Realistic": 2, "Safe": 2}
     picked, picked_ids, picked_ct = [], set(), set()
 
+    def _title_dedup_key(t):
+        s = re.sub(r"\s*&\s*", " and ", (t or "").strip().lower())
+        s = re.sub(r"[^a-z0-9]+", " ", s).strip()
+        return s
+
     def _try_add(j):
         uid = j.get("uid") or j["id"]
-        ct = (norm_name(j.get("company") or ""), (j.get("title") or "").strip().lower())
+        ct = (norm_name(j.get("company") or ""), _title_dedup_key(j.get("title") or ""))
         if uid in picked_ids or ct in picked_ct:
             return False
         picked.append(j)
