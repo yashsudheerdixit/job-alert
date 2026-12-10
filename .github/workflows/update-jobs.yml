@@ -1,0 +1,31 @@
+name: Update Job Alert Dashboard
+
+on:
+  schedule:
+    # Runs every 6 hours UTC so the live Netlify dashboard stays fresh daily
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  scan-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan all eligible companies and build static dashboard
+        run: |
+          python3 job_alert.py setup --role 1,2,3,4 --exp fresher --loc "india, remote" --college "G.H. Raisoni College of Engineering" --companies all --background no --no-open
+          python3 job_alert.py today --all --days 14 --no-open
+          python3 job_alert.py publish --build-only --out dist
+
+      - name: Deploy updated dashboard to Netlify
+        if: ${{ secrets.NETLIFY_AUTH_TOKEN != '' && secrets.NETLIFY_SITE_ID != '' }}
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          npx -y netlify-cli deploy --prod --dir=dist --site="$NETLIFY_SITE_ID"

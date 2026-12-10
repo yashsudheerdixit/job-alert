@@ -1,93 +1,144 @@
-# Job Alert
+# Job Alert (Personalized Edition)
 
-Type the companies you want. Each day you get:
+A lightweight, zero-dependency Python 3.8+ CLI job tracker & auto-router tailored for **Yash Sudheer Dixit** (B.Tech CSE-AI, June 2026, G.H. Raisoni College of Engineering, Nagpur).
 
-- the jobs they **posted today** that fit your role and experience, with the **Apply** link
-- LinkedIn searches for **people at that company** to ask for a referral: alumni from your college, people in your role, and recruiters
-
-Apply on day one, not three weeks later.
-
-It runs on your own computer. You don't need an account or to install anything except Python.
-
-## 0. Get this folder
-
-On the GitHub page, click the green **Code** button, then **Download ZIP**, and unzip it. If you use git, you can also run `git clone` on the repository link instead.
-
-**Shortcut:** if you use an AI coding assistant that runs on your computer, such as Claude Code or Codex, open this folder in it and say **"set this up for me"**. It asks you the questions in chat and does the rest. A chatbot in your browser can't do this, because it can't run anything on your computer.
-
-## 1. Install Python (skip if you have it)
-
-- **Windows:** download it from [python.org/downloads](https://www.python.org/downloads/). In the installer, **tick "Add python.exe to PATH"**.
-- **Mac:** Python is usually already there. If not, download it from [python.org/downloads](https://www.python.org/downloads/).
-
-## 2. Start it
-
-- **Windows:** double-click **`Job Alert (Windows).bat`**
-- **Mac:** double-click **`Job Alert (Mac).command`**. If your Mac blocks it ("unidentified developer" or "can't be opened"), open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On older macOS, right-click the file and choose **Open** instead. Or skip the file: open Terminal in this folder and type `python3 job_alert.py`.
-
-The first time, it asks 7 quick questions:
-
-1. What role do you want (software, data/ML, DevOps, QA, product, hardware)?
-2. Your experience (internship, fresher, 1-3 years...)
-3. Cities (just press Enter for anywhere in India)
-4. Your college (used to find alumni)
-5. Companies, e.g. `Google, Amazon, NVIDIA, JPMorgan, Swiggy`
-6. Phone alerts (optional)
-7. Check automatically every 30 minutes? (say yes)
-
-Then your browser opens a page with today's jobs, each with an **Apply** button and **referral** buttons.
-
-**After that:** double-click the same file any time to see today's jobs. If you said yes to question 7, your computer also checks every 30 minutes while it's on and pops up an alert when a new job appears.
-
-## Getting a referral
-
-Each company has buttons that open LinkedIn searches:
-
-- **Alumni from your college** who work there. These are your best bet.
-- **People in your role** at that company
-- **Recruiters** at that company
-
-Pick 2 or 3 people. Send a short connection note: who you are, the exact job link, and one line on why you fit. Do it the same day the job is posted.
-
-## Which companies work?
-
-About 95 companies are built in, including Google, Amazon, NVIDIA, Salesforce, Adobe, Intel, JPMorgan, Oracle, PayPal, Visa, Cisco, Mastercard, Target, Stripe, Databricks, Swiggy, PhonePe, Razorpay, Meesho, CRED and Paytm. The full list is in `companies.json`.
-
-For a company that isn't built in, type its name anyway. The script looks for its job board on its own and asks you to confirm. If it still can't find it, it asks you to paste one job link from the company's careers site. You only do that once.
-
-Some companies, like Microsoft, Meta, Apple, Flipkart and Uber, run job sites this script can't read. For those you still get the careers-page link and the LinkedIn referral buttons.
-
-## More commands (optional)
-
-On a Mac, type `python3`. On Windows, type `python`. Run these from this folder:
-
-| Command | What it does |
-|---|---|
-| `python3 job_alert.py search Akamai --exp fresher` | One-off search for any company |
-| `python3 job_alert.py today --days 7` | Jobs from the past week instead of today |
-| `python3 job_alert.py add Rubrik, Zscaler` | Watch more companies |
-| `python3 job_alert.py find Zepto` | Look up a company that isn't built in |
-| `python3 job_alert.py add Zepto --url <job link>` | Watch it using a job link from its careers site |
-| `python3 job_alert.py remove Rubrik` | Stop watching a company |
-| `python3 job_alert.py setup` | Change your role, experience, cities or college |
-| `python3 job_alert.py setup --role 1 --exp fresher --loc india --college "NIT Trichy" --companies "Google, Amazon" --background yes` | All the setup answers in one line |
-| `python3 job_alert.py uninstall` | Stop the background checks |
-| `python3 job_alert.py test-notify` | Send yourself a test alert |
-
-Use quotes or commas for names with spaces: `search "Goldman Sachs"`.
-
-## Good to know
-
-- Your settings and alerts are saved in a folder called `.job-alert` in your home folder. Every alert you've received is listed, with links, in `.job-alert/alerts.html`.
-- "Posted today" means roughly the last 24 hours. Some sites only give the date, so you may also see jobs from yesterday.
-- **Workday** (used by NVIDIA, Walmart, Adobe and others) stops answering for a while if it gets too many requests from one internet connection. The script waits a few seconds between requests. If Workday still says "slow down", the script tries again at the next check, usually within the hour. The more Workday companies you watch, the more likely this is.
-- The experience filter reads job titles and lines like "3+ years of experience". It isn't perfect, so if a job looks close, open it.
-- On a Mac, if alerts don't pop up, allow notifications for **Script Editor** in System Settings > Notifications.
+It fetches freshly posted jobs directly from company ATS boards (Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Oracle Recruiting, Amazon, and Google), filters out seniority/academic/location traps, classifies every matched job into the right **Master Resume Lane (A/B/C/D)** with the 2 best matching GitHub repos, and gives you an interactive HTML dashboard with 1-click referral notes.
 
 ---
 
-### For whoever shares this with students
+## 1. Profile & Smart Defaults
 
-- To add or fix a company, edit `companies.json`. Use `url` for a job-board link, `urls` for several job sites, or `careers` alone for a site that can't be read.
-- Every copy of the script downloads `companies.json` from this GitHub repository once a day (`DIRECTORY_URL` near the top of `job_alert.py`). So when you push a change to `companies.json`, students get it automatically, without downloading again.
-- Supported job sites: Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Oracle Recruiting, Amazon and Google.
+Pre-configured in `setup`:
+
+- **Name:** Yash Sudheer Dixit
+- **Education:** B.Tech CSE (AI), G.H. Raisoni College of Engineering, Nagpur (June 2026, 7.26 CGPA / 65.1%)
+- **Experience:** `fresher` (0–1 years / New Grad / NATS Eligible; 6-month Full Stack Developer Internship at SS Infotech Pvt. Ltd)
+- **Locations:** `india, remote` (Global Remote open to India + India cities)
+- **College (LinkedIn alumni links):** `G.H. Raisoni College of Engineering`
+- **GitHub:** https://github.com/yashsudheerdixit
+
+---
+
+## 2. 4-Lane Auto-Classifier & Master Resume Router
+
+Every matched job is automatically tagged with the exact PDF resume to upload and the 2 best GitHub repos:
+
+| Lane | Target Roles | Master Resume PDF | Matched Repos |
+|---|---|---|---|
+| **Resume A** | Full-Stack, AI, SDE, Backend, Frontend, GenAI/LLM/RAG, Forward Deployed | `yash_dixit_master_a_fullstack_ai_sde_resume.pdf` | SignalScout, HybridRAG Bench, NightReel |
+| **Resume B** | QA, SDET, Playwright, IT Apprentice, NATS, GET, Linux, DevOps/SRE, Cloud, SOC | `yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf` | Sentinel QE, SQL Warehouse DQ Monitor |
+| **Resume C** | Data Engineer, Analytics/BI Engineer, ML Engineer, MLOps, PySpark, SQL, ETL | `yash_dixit_master_c_data_ml_resume.pdf` | Medallion Lakehouse ETL, SQL Warehouse DQ Monitor, ChurnGuard ML |
+| **Resume D** | Presales, Solutions Engineer/Consultant, GTM Engineer, Implementation, TAM, Dev Support | `yash_dixit_master_d_presales_gtm_solutions_resume.pdf` | SignalScout, HybridRAG Bench |
+
+---
+
+## 3. Strict Eligibility & Anti-Noise Filtering
+
+Automatically rejects:
+- **Seniority:** 2+ years minimum experience, Senior, Sr, Staff, Principal, Lead, Manager, Director, Architect, Head of, SDE-2/3, II/III/IV.
+- **Academic / Batch traps:** >7.26 CGPA cutoffs (7.5+/8.0+), >65.1% academic aggregate cutoffs, Tier-1/IIT/NIT-only restrictions, Master's/PhD-required roles, 2027-only graduation batch.
+- **Remote / Location traps:** "Remote" roles locked to US work authorization, 401(k)-only US roles, EU/UK/Canada/LATAM-only locks, or non-India country restrictions.
+- **Irrelevant roles:** L1 voice/BPO/call center support, non-technical sales/cold-calling, mechanical/civil/electrical/core engineering & NATS apprenticeships.
+
+Results are priority-ranked by:
+1. Posted in the last **24–48 hours** first.
+2. **Global Remote (open to India)** > **India Remote / WFH** > **Bengaluru, Pune, Hyderabad, Noida/NCR** > **Rest of India**.
+
+---
+
+## 4. Quick Start
+
+### Linux (Arch / Wayland / Niri)
+```bash
+chmod +x job_alert.sh
+./job_alert.sh setup
+```
+Or run directly:
+```bash
+python3 job_alert.py
+```
+
+### Windows
+Double-click **`Job Alert (Windows).bat`**, or run in PowerShell/Terminal:
+```powershell
+python job_alert.py
+```
+
+### macOS
+Double-click **`Job Alert (Mac).command`** or run `python3 job_alert.py`.
+
+### One-Line Non-Interactive Setup
+```bash
+python3 job_alert.py setup --role 1,2,3,4 --exp fresher --loc "india, remote" --college "G.H. Raisoni College of Engineering" --companies "Google, Amazon, NVIDIA, Databricks, Atlan, Postman, BrowserStack, Razorpay, Grafana Labs, Supabase" --background yes
+```
+
+---
+
+## 5. HTML Dashboard (`~/.job-alert/alerts.html` & `results.html`)
+
+- **Production SaaS UI:** Light/Dark theme toggle, KPI summary cards (`Eligible Roles`, `Fresh <=48h`, `Remote / WFH`, `Applied in Pipeline`), and a **30-Day Sprint** progress tracker.
+- **Search, Sort & Filter Pills:** Instant search across title, company, location, skill, and ID; sort by Priority, Newest, or Company A–Z; filter pills for `All`, `Resume A (SDE/AI)`, `Resume B (QA/IT)`, `Resume C (Data/ML)`, `Resume D (Presales/GTM)`, `Remote Only`, `Fresh <=48h`, and `Direct Portals` (including TCS, Infosys, Wipro, Microsoft, Zoho, and NATS 2.0).
+- **Color-Coded Resume Badges:** Shows the exact `.pdf` filename to upload, matched skill chips, and clickable links to the 2 best matching GitHub repos.
+- **1-Click Outreach:** **Copy Referral Note** (tight 3-line LinkedIn alumni/peer message) + **Copy Cold DM** (concise recruiter/hiring-manager outreach message).
+- **Browser Pipeline + CLI Sync:** Mark jobs Applied/Dismissed directly in the browser (`localStorage`) and copy the generated CLI sync command anytime.
+
+---
+
+## 6. CLI Commands & Netlify Hosting
+
+| Command | What it does |
+|---|---|
+| `python3 job_alert.py` | Runs `today` (or `setup` on first run) |
+| `python3 job_alert.py today --all --days 14` | Scan **every** company in `companies.json` for the last 14 days |
+| `python3 job_alert.py today --days 3 --publish` | Scan watched companies and deploy updated dashboard to Netlify |
+| `python3 job_alert.py publish --site <site_id>` | Build `dist/` (`index.html`, `alerts.html`, `results.html`) and deploy to Netlify |
+| `python3 job_alert.py search "Databricks" --exp fresher` | One-off search without changing your watchlist |
+| `python3 job_alert.py applied <job_id>` | Mark job(s) as applied and hide from future runs |
+| `python3 job_alert.py dismiss <job_id>` | Dismiss job(s) and hide from future runs |
+| `python3 job_alert.py applied --list` | List jobs marked as applied (`--undo <id>` to restore) |
+| `python3 job_alert.py add "Supabase, Vercel"` | Watch additional companies |
+| `python3 job_alert.py add "Zepto" --url <job link>` | Watch a company using a job link from its careers site |
+| `python3 job_alert.py find "Company"` | Probe a company's ATS board without modifying config |
+| `python3 job_alert.py remove "Company"` | Stop watching a company |
+| `python3 job_alert.py companies` | List watched companies |
+| `python3 job_alert.py install` | Enable 30-minute background checks |
+| `python3 job_alert.py uninstall` | Stop background checks |
+| `python3 job_alert.py run` | Run one background check cycle (auto-publishes if `netlify_site_id` is set) |
+| `python3 job_alert.py watch` | Keep checking every 30 min in the foreground |
+| `python3 job_alert.py test-notify` | Send a test notification (includes `[Resume A]` tag) |
+
+### Cloud Schedule (GitHub Actions -> Netlify)
+Included [`.github/workflows/update-jobs.yml`](.github/workflows/update-jobs.yml) runs every 6 hours, scans all companies in `companies.json`, and deploys the refreshed dashboard to Netlify when `NETLIFY_AUTH_TOKEN` and `NETLIFY_SITE_ID` repository secrets are set.
+
+---
+
+## 7. Arch Linux (Wayland / Niri) `systemd --user` Background Setup
+
+On Linux, `python3 job_alert.py install` automatically installs and enables a user-level `systemd` timer and service:
+
+- `~/.config/systemd/user/job-alert.service`
+- `~/.config/systemd/user/job-alert.timer` (runs every 30 minutes, `Persistent=true`)
+
+Desktop notifications use `notify-send` (requires `libnotify` and a Wayland notification daemon such as `mako`, `dunst`, or `swaync` running in Niri). Every desktop, `ntfy`, and Telegram notification title is prefixed with `[Resume A/B/C/D]` so you immediately know which resume to grab.
+
+Useful `systemd` inspection commands on Arch Linux:
+```bash
+systemctl --user status job-alert.timer
+systemctl --user list-timers job-alert.timer
+journalctl --user -u job-alert.service -n 30
+```
+
+To remove the timer/service:
+```bash
+python3 job_alert.py uninstall
+```
+
+On Windows, `install` registers a Windows Task Scheduler task (`JobAlert`) running silently via `pythonw.exe` every 30 minutes. On macOS, it registers a `launchd` LaunchAgent.
+
+---
+
+## 8. Good to Know
+
+- All settings, state (`applied`, `dismissed`, `seen`), logs, and HTML dashboards live in `~/.job-alert/`.
+- Supported ATS platforms: **Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Oracle Recruiting, Amazon, Google**.
+- **Workday** rate-limits rapid requests; `WORKDAY_GAP = 4.0` seconds and 30-minute intervals avoid temporary blocks.
