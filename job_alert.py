@@ -212,7 +212,8 @@ LANES = {
         "pdf": "yash_dixit_master_c_data_ml_resume.pdf",
         "linkedin_role": "data engineer",
         "primary_keywords": [
-            "data engineer", "analytics engineer", "data analyst", "bi analyst",
+            "data engineer", "data engineering", "data platform",
+            "analytics engineer", "data analyst", "bi analyst",
             "business intelligence", "ml engineer", "machine learning", "mlops",
             "data scientist", "bi engineer",
         ],
@@ -251,6 +252,7 @@ ROLE_PRESETS = [
 SENIOR = [
     "senior", "sr", "staff", "principal", "lead", "manager", "director", "head",
     "head of", "architect", "vp", "vice president", "chief", "distinguished", "fellow",
+    "lmts", "smts", "mts", "sme",
 ]
 ENTRY = [
     "intern", "internship", "new grad", "graduate", "fresher", "trainee",
@@ -282,9 +284,9 @@ IRRELEVANT_TITLE_PHRASES = [
     # L1 voice / BPO / call center support
     "voice process", "non voice", "non-voice", "bpo", "call center", "call centre",
     "telecaller", "tele-caller", "customer care", "customer service representative",
-    "l1 support", "tier 1 support", "tier-1 support", "helpdesk", "help desk",
+    "l1", "l1 support", "tier 1 support", "tier-1 support", "helpdesk", "help desk",
     "chat support", "inbound voice", "outbound voice", "process associate",
-    "back office", "telephony support",
+    "back office", "telephony support", "voice",
     # Non-technical sales / cold-calling
     "cold calling", "cold-calling", "telesales", "tele sales", "inside sales",
     "field sales", "direct sales", "b2b sales", "b2c sales", "sales executive",
@@ -292,7 +294,10 @@ IRRELEVANT_TITLE_PHRASES = [
     "business development executive", "bde", "business development representative",
     "bdr", "sales development representative", "sdr", "lead generation",
     "door to door", "retail sales", "account executive",
-    # Mechanical / civil / electrical / non-CS engineering & NATS
+    # Off-stack / Hardware / Mobile / SAP / Mechanical & non-CS engineering
+    "hardware", "vlsi", "soc", "physical design", "silicon", "rtl", "firmware",
+    "embedded", "analog", "ios", "swift", "objective-c", "objective c",
+    "android", "flutter", "sap", "salesforce admin",
     "mechanical", "civil", "electrical", "instrumentation", "chemical engineer",
     "chemical engineering", "metallurgy", "automobile", "automotive",
     "manufacturing engineer", "production engineer", "maintenance engineer",
@@ -913,12 +918,13 @@ NON_INDIA_LOC_RE = re.compile(
     r"\b(?:u\.?s\.?a?\.?|united\s+states|canada|u\.?k\.?|united\s+kingdom|england|"
     r"scotland|ireland|germany|france|netherlands|holland|spain|italy|poland|"
     r"sweden|switzerland|austria|belgium|denmark|norway|finland|portugal|"
-    r"czech|romania|europe|eu|emea|latam|latin\s+america|north\s+america|"
-    r"americas|amer|australia|new\s+zealand|japan|singapore|korea|china|"
-    r"taiwan|hong\s+kong|brazil|mexico|argentina|colombia|israel|uae|dubai|"
-    r"philippines|vietnam|thailand|indonesia|malaysia|san\s+francisco|new\s+york|"
-    r"seattle|austin|boston|chicago|los\s+angeles|bay\s+area|london|berlin|"
-    r"dublin|toronto|vancouver|amsterdam|paris|sydney|melbourne|tokyo)\b",
+    r"czech|romania|europe|eu|emea|mea|ksa|saudi|saudi\s+arabia|riyadh|"
+    r"middle\s+east|latam|latin\s+america|north\s+america|americas|amer|"
+    r"australia|new\s+zealand|japan|singapore|korea|china|taiwan|hong\s+kong|"
+    r"brazil|mexico|argentina|colombia|israel|uae|dubai|philippines|vietnam|"
+    r"thailand|indonesia|malaysia|san\s+francisco|new\s+york|seattle|austin|"
+    r"boston|chicago|los\s+angeles|bay\s+area|london|berlin|dublin|toronto|"
+    r"vancouver|amsterdam|paris|sydney|melbourne|tokyo)\b",
     re.I,
 )
 US_STATE_CODE_RE = re.compile(
@@ -985,15 +991,23 @@ US_AUTH_TRAP_RE = re.compile(
 )
 US_401K_RE = re.compile(r"\b401\s*\(?k\)?\b", re.I)
 NON_INDIA_LOCK_RE = re.compile(
-    r"\b(?:eu|europe|emea|u\.?\s*k\.?|canada|latam|americas|australia|singapore|germany)[- ]only\b"
+    r"\b(?:eu|europe|emea|mea|ksa|saudi|u\.?\s*k\.?|canada|latam|americas|australia|singapore|germany)[- ]only\b"
     r"|\b(?:must|required\s+to)\s+(?:reside|be\s+located|live|be\s+based|have\s+the\s+right\s+to\s+work|be\s+authorized\s+to\s+work)\s+"
-    r"in\s+(?:the\s+)?(?:eu|europe|emea|u\.?\s*k\.?|united\s+kingdom|canada|germany|france|ireland|netherlands|australia|singapore|latam|north\s+america)\b"
+    r"in\s+(?:the\s+)?(?:eu|europe|emea|mea|ksa|saudi\s+arabia|u\.?\s*k\.?|united\s+kingdom|canada|germany|france|ireland|netherlands|australia|singapore|latam|north\s+america)\b"
     r"|\bright\s+to\s+work\s+in\s+(?:the\s+)?(?:u\.?\s*k\.?|eu|europe|european\s+union|ireland|germany|canada|australia)\b"
     r"|\b(?:excluding|excl\.?|not\s+open\s+to|outside)\s+india\b",
     re.I,
 )
 IRRELEVANT_JD_RE = re.compile(
     r"\b(?:cold[- ]calling|outbound\s+sales\s+calls?|telecalling|tele[- ]sales|inbound\s+voice\s+calls?|bpo\s+voice)\b",
+    re.I,
+)
+JD_SENIORITY_RE = re.compile(
+    r"\b(?:lmts|smts|staff\s+software\s+engineer|principal\s+software\s+engineer|senior\s+software\s+engineer)\b",
+    re.I,
+)
+JD_OFFSTACK_RE = re.compile(
+    r"\b(?:sap\s+abap|sap\s+s/4hana|salesforce\s+administrator|rtl\s+design|physical\s+design\s+verification|objective-?c)\b",
     re.I,
 )
 
@@ -1106,21 +1120,48 @@ LOC_TIER_LABELS = {
 
 
 STRETCH_COMPANIES = {
-    "openai", "anthropic", "google", "nvidia", "databricks", "stripe", "palantir",
-    "snowflake", "plaid", "figma", "discord", "airbnb", "doordash", "rubrik",
-    "coinbase", "salesforce", "adobe", "visa", "mastercard", "jpmorganchase",
-    "morganstanley", "towerresearchcapital", "perplexity", "cohere",
+    "amazon", "google", "microsoft", "meta", "apple", "openai", "anthropic",
+    "nvidia", "databricks", "stripe", "palantir", "snowflake", "plaid", "figma",
+    "discord", "airbnb", "doordash", "rubrik", "coinbase", "salesforce", "adobe",
+    "visa", "mastercard", "jpmorganchase", "morganstanley", "goldmansachs",
+    "towerresearchcapital", "perplexity", "cohere", "supabase", "vercel",
+    "linear", "langchain", "grafanalabs", "gitlab", "cloudflare", "datadog",
+    "mongodb", "elastic", "atlan", "replit", "canonical", "confluent",
+}
+
+REALISTIC_COMPANIES = {
+    "oracle", "intel", "texasinstruments", "cisco", "paypal", "postman",
+    "browserstack", "freshworks", "zscaler", "crowdstrike", "druva", "harness",
+    "phonepe", "swiggy", "razorpay", "cred", "meesho", "paytm", "groww",
+    "inmobi", "mindtickle", "highradius", "uniphore", "blackrock", "barclays",
+    "fidelityinvestments", "fidelityinternational", "lseg", "spglobal",
+    "expedia", "ebay", "hp", "hewlettpackardenterprise", "redhat", "broadcom",
+    "micron", "cadence", "appliedmaterials", "marvell", "ciena", "f5",
+    "philips", "gehealthcare", "thomsonreuters", "sprinklr", "qualcomm",
+    "akamai", "netapp", "nutanix", "synopsys", "zoom", "intuit", "uber",
+    "flipkart", "atlassian", "agoda", "bookingcom", "ubs", "ea", "lowes",
+    "ibm", "sap", "deshaw", "zomato", "zerodha", "zoho", "myntra", "ola",
+    "urbancompany", "nykaa", "lenskart", "juspay", "rippling", "innovaccer",
+    "chargebee", "clevertap", "moengage", "sharechat", "navi", "slice",
+    "twilio", "okta", "pinterest", "reddit", "robinhood", "glean", "arcesium",
+    "transunion", "equifax", "comcast", "dell", "autodesk", "analogdevices",
+    "nxp", "kla", "statestreet", "wellsfargo", "americanexpress", "paloaltonetworks",
+    "grab", "fimoney",
 }
 
 
 def classify_band(company_name, title, lane):
+    """Band calibration:
+    Stretch = FAANG / Big Tech / selective global remote startups
+    Realistic = mid-size product / SaaS / MNC fresher roles (0-1 yr)
+    Safe = 2026-batch GETs, Indian IT services, NATS IT apprenticeships, low-applicant fresher roles
+    Never tag FAANG / Big Tech / global product MNCs as Safe."""
     cn = norm_name(company_name or "")
-    t = (title or "").lower()
-    if lane == "B" or any(k in t for k in ("apprentice", "nats", "trainee", "qa", "quality", "test", "support", "data analyst", "bi ", "data center", "technician")):
-        return "Safe" if cn not in STRETCH_COMPANIES else "Realistic"
-    if cn in STRETCH_COMPANIES or (cn == "amazon" and any(k in t for k in ("software dev", "sde", "applied ai", "ml"))):
+    if cn in STRETCH_COMPANIES:
         return "Stretch"
-    return "Realistic"
+    if cn in REALISTIC_COMPANIES:
+        return "Realistic"
+    return "Safe"
 
 
 def why_you_fit(job):
@@ -1137,26 +1178,33 @@ def why_you_fit(job):
 
 
 def top5_apply_first(jobs):
-    """Build balanced Top 5 queue: 1 Stretch + 2 Realistic + 2 Safe (prioritizing fresh/location)."""
+    """Build balanced Top 5 queue: 1 Stretch + 2 Realistic + 2 Safe (prioritizing fresh/location,
+    diverse companies/titles, and clean backfill when fewer Safe ATS roles exist)."""
     ordered = sorted(jobs, key=job_sort_key)
     quotas = {"Stretch": 1, "Realistic": 2, "Safe": 2}
-    picked, picked_ids = [], set()
+    picked, picked_ids, picked_ct = [], set(), set()
+
+    def _try_add(j):
+        uid = j.get("uid") or j["id"]
+        ct = (norm_name(j.get("company") or ""), (j.get("title") or "").strip().lower())
+        if uid in picked_ids or ct in picked_ct:
+            return False
+        picked.append(j)
+        picked_ids.add(uid)
+        picked_ct.add(ct)
+        return True
+
     for band in ("Stretch", "Realistic", "Safe"):
         need = quotas[band]
         for j in ordered:
             if len([x for x in picked if x.get("band") == band]) >= need:
                 break
-            uid = j.get("uid") or j["id"]
-            if j.get("band") == band and uid not in picked_ids:
-                picked.append(j)
-                picked_ids.add(uid)
+            if j.get("band") == band:
+                _try_add(j)
     for j in ordered:
         if len(picked) >= 5:
             break
-        uid = j.get("uid") or j["id"]
-        if uid not in picked_ids:
-            picked.append(j)
-            picked_ids.add(uid)
+        _try_add(j)
     return picked[:5]
 
 
@@ -1215,8 +1263,12 @@ def strict_place_match(loc, wanted):
 
 TITLE_PAREN_COUNTRY_RE = re.compile(
     r"\(([^)]*\b(?:u\.?\s*s\.?\s*a?\.?|united\s+states|canada|u\.?\s*k\.?|united\s+kingdom|"
-    r"germany|france|ireland|netherlands|spain|poland|europe|eu|emea|latam|australia|"
-    r"singapore|japan)\b[^)]*)\)",
+    r"germany|france|ireland|netherlands|spain|poland|europe|eu|emea|mea|ksa|saudi|"
+    r"middle\s+east|latam|australia|singapore|japan)\b[^)]*)\)",
+    re.I,
+)
+TITLE_REGION_SUFFIX_RE = re.compile(
+    r"(?:,|\s[-–—|]\s)\s*(?:u\.?\s*s\.?|u\.?\s*k\.?|eu|emea|mea|ksa|saudi|latam|anz|north\s+america)\s*$",
     re.I,
 )
 
@@ -1225,6 +1277,8 @@ def _remote_trap_in_location(loc, title=""):
     if title and not _has_india(loc):
         m = TITLE_PAREN_COUNTRY_RE.search(title)
         if m and not _has_india(m.group(1)) and not re.search(r"\b(?:global|worldwide|anywhere)\b", m.group(1), re.I):
+            return True
+        if TITLE_REGION_SUFFIX_RE.search(title):
             return True
     if not loc or _has_india(loc):
         return False
@@ -1287,6 +1341,10 @@ def jd_reject_reason(text, title="", location=""):
         return rtrap
     if IRRELEVANT_JD_RE.search(text):
         return "irrelevant-jd"
+    if JD_SENIORITY_RE.search(text):
+        return "senior-jd"
+    if JD_OFFSTACK_RE.search(text):
+        return "offstack-jd"
     return None
 
 
@@ -1370,7 +1428,7 @@ def enrich(src, jobs, profile, state):
         ckey = f"{src['key']}|{j['id']}"
         with _state_lock:
             cached = state["details"].get(ckey)
-        if cached and cached.get("v") == 2:
+        if cached and cached.get("v") == 3:
             j["min_years"] = cached.get("y")
             j["jd_reject"] = cached.get("rej")
             if cached.get("loc"):
@@ -1386,7 +1444,7 @@ def enrich(src, jobs, profile, state):
             j["_cached_lane"] = cls["lane"]
             with _state_lock:
                 state["details"][ckey] = {
-                    "v": 2, "y": j["min_years"], "loc": "", "rej": j["jd_reject"],
+                    "v": 3, "y": j["min_years"], "loc": "", "rej": j["jd_reject"],
                     "lane": cls["lane"], "t": int(time.time()),
                 }
             j["text"] = None
@@ -1396,7 +1454,7 @@ def enrich(src, jobs, profile, state):
         ckey = f"{src['key']}|{j['id']}"
         with _state_lock:
             cached = state["details"].get(ckey)
-        if cached and cached.get("v") == 2:
+        if cached and cached.get("v") == 3:
             continue
         multi = is_multi_location(j["location"])
         ambig_remote = _is_ambiguous_remote(j["location"])
@@ -1416,7 +1474,7 @@ def enrich(src, jobs, profile, state):
         j["_cached_lane"] = cls["lane"]
         with _state_lock:
             state["details"][ckey] = {
-                "v": 2, "y": j["min_years"], "loc": locs, "rej": j["jd_reject"],
+                "v": 3, "y": j["min_years"], "loc": locs, "rej": j["jd_reject"],
                 "lane": cls["lane"], "t": int(time.time()),
             }
 
@@ -1442,9 +1500,13 @@ def check_source(src, profile, days, state, only_new, company_name=""):
     seen = state["seen"].get(src["key"])
     first = seen is None
 
+    strict_dates = bool(profile.get("strict_dates"))
+
     def recent(j, max_days):
         if j["age_h"] is not None:
             return j["age_h"] <= max_days * 24
+        if strict_dates:
+            return False
         # The site doesn't show a date: use when we first saw the job (not on our first look).
         t = None if first else seen.get(j["id"])
         return not first and (t is None or time.time() - t <= max_days * 86400)
@@ -2570,6 +2632,8 @@ def cmd_today(args, cfg):
         print("You're not watching any companies yet. Add some with:  add Google, Amazon, Stripe  (or run: today --all)")
         return
     profile = _default_profile(cfg.get("profile"))
+    if getattr(args, "strict_dates", False):
+        profile["strict_dates"] = True
     state = load_state()
     days = max(1, args.days)
     blocks = run_checks(companies, profile, days, state)
@@ -2597,6 +2661,8 @@ def all_lane_keywords():
 
 def cmd_search(args, cfg):
     profile = dict(cfg.get("profile") or {})
+    if getattr(args, "strict_dates", False):
+        profile["strict_dates"] = True
     if args.role:
         profile["roles"], profile["role_label"], profile["lanes"] = parse_roles(args.role)
     if args.exp:
@@ -2690,6 +2756,8 @@ def cmd_publish(args, cfg):
     out_dir = os.path.abspath(getattr(args, "out", None) or os.path.join(HERE, "dist"))
     os.makedirs(out_dir, exist_ok=True)
     profile = _default_profile(cfg.get("profile"))
+    if getattr(args, "strict_dates", False):
+        profile["strict_dates"] = True
     state = load_state()
     if not os.path.exists(RESULTS_HTML):
         companies = cfg.get("companies") or all_directory_companies()
@@ -2703,6 +2771,9 @@ def cmd_publish(args, cfg):
     shutil.copy2(ALERTS_HTML, os.path.join(out_dir, "alerts.html"))
     if os.path.exists(RESULTS_JSON):
         shutil.copy2(RESULTS_JSON, os.path.join(out_dir, "jobs.json"))
+        root_json = os.path.join(HERE, "jobs.json")
+        if os.path.abspath(out_dir) != os.path.abspath(HERE):
+            shutil.copy2(RESULTS_JSON, root_json)
     else:
         save_json(os.path.join(out_dir, "jobs.json"), {
             "updated_at": datetime.now(timezone.utc).isoformat(),
@@ -3207,6 +3278,7 @@ def main():
     for p in (s, sub.add_parser("today", help="jobs posted recently at the companies you watch")):
         p.add_argument("--days", type=int, default=1, help="how many days back to look (default 1)")
         p.add_argument("--no-open", action="store_true", help="don't open the results in the browser")
+        p.add_argument("--strict-dates", action="store_true", help="reject undated job listings")
     today_p = sub._name_parser_map["today"]
     today_p.add_argument("--all", action="store_true", help="scan EVERY company in companies.json")
     today_p.add_argument("--publish", action="store_true", help="publish updated dashboard to Netlify")
@@ -3235,6 +3307,8 @@ def main():
     sub.add_parser("remove").add_argument("company", nargs="+")
     for name in ("companies", "install", "uninstall", "run", "watch", "test-notify"):
         sub.add_parser(name)
+    run_p = sub._name_parser_map["run"]
+    run_p.add_argument("--publish", action="store_true", help="publish to Netlify after check")
     args = parser.parse_args()
     cfg = load_config()
 
@@ -3248,8 +3322,6 @@ def main():
             return
         cmd = "setup"
         args.days, args.no_open = 1, False
-    run_p = sub._name_parser_map["run"]
-    run_p.add_argument("--publish", action="store_true", help="publish to Netlify after check")
     commands = {"search": cmd_search, "today": cmd_today, "add": cmd_add, "find": cmd_find, "remove": cmd_remove,
                 "companies": cmd_companies, "setup": cmd_setup, "install": cmd_install,
                 "uninstall": cmd_uninstall, "run": cmd_run, "watch": cmd_watch,

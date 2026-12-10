@@ -1,8 +1,9 @@
 __pycache__/
 *.pyc
 .DS_Store
+.env
+.env.*
 .netlify/
-dist/
 # Leftovers from the old version (settings now live in ~/.job-alert)
 config.json
 config.example.json

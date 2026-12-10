@@ -1,0 +1,358 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>New job alerts</title><style>
+:root{
+  --bg:#f4f6fb;--card:#ffffff;--border:#e2e8f0;--text:#0f172a;--muted:#475569;
+  --accent:#2563eb;--accent-h:#1d4ed8;--soft:#f8fafc;--tag-bg:#ecfdf5;--tag-fg:#047857;
+  --warn-bg:#fffbeb;--warn-fg:#b45309;--chip-bg:#f1f5f9;--chip-fg:#334155;
+  --shadow:0 1px 3px rgba(15,23,42,.06),0 1px 2px rgba(15,23,42,.04);
+}
+[data-theme="dark"]{
+  --bg:#0b1120;--card:#111827;--border:#1f2937;--text:#f1f5f9;--muted:#94a3b8;
+  --accent:#3b82f6;--accent-h:#60a5fa;--soft:#1e293b;--tag-bg:#064e3b;--tag-fg:#6ee7b7;
+  --warn-bg:#451a03;--warn-fg:#fcd34d;--chip-bg:#1e293b;--chip-fg:#cbd5e1;
+  --shadow:0 1px 3px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+body{font:14.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+     margin:0;background:var(--bg);color:var(--text);transition:background .15s,color .15s}
+main{max-width:1120px;margin:0 auto;padding:24px 16px 72px}
+.topbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0;font-size:13.5px}
+.top-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn-top{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);
+         border-radius:8px;padding:6px 11px;font-size:12.5px;font-weight:500;text-decoration:none;
+         display:inline-flex;align-items:center;gap:5px;box-shadow:var(--shadow)}
+.btn-top:hover{background:var(--soft)}
+.profile-bar{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 16px;
+             margin:0 0 14px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;
+             gap:8px 16px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+.profile-bar strong{color:var(--text)}
+.profile-links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.profile-links a{color:var(--accent);text-decoration:none;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 14px}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.kpi-v{font-size:22px;font-weight:700;line-height:1.2;color:var(--text)}
+.kpi-l{font-size:12px;color:var(--muted);margin-top:2px}
+.sprint{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 14px;
+        margin:0 0 14px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;
+        font-size:13px;box-shadow:var(--shadow)}
+.prog-wrap{flex:1;min-width:180px;max-width:320px;height:8px;background:var(--chip-bg);border-radius:999px;overflow:hidden}
+.prog-bar{height:100%;background:linear-gradient(90deg,#2563eb,#10b981);width:0%;transition:width .25s ease}
+.toolbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:8px 0 10px;margin:0 0 10px;
+         border-bottom:1px solid var(--border)}
+.search-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.search-in{flex:1;min-width:220px;padding:8px 12px;border-radius:8px;border:1px solid var(--border);
+           background:var(--card);color:var(--text);font:inherit;font-size:13.5px}
+.sort-sel{padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);
+          color:var(--text);font:inherit;font-size:13px}
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);
+      border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:500;transition:all .12s ease}
+.pill:hover{border-color:var(--accent)}
+.pill.active{background:var(--text);border-color:var(--text);color:var(--bg)}
+.pill.remote.active{background:#0f766e;border-color:#0f766e;color:#fff}
+.pill.fresh.active{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+.pill.portals.active{background:#6d28d9;border-color:#6d28d9;color:#fff}
+.pill .cnt{opacity:.75;font-weight:400;margin-left:3px}
+.vis-count{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:500}
+section{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;
+        margin:0 0 14px;box-shadow:var(--shadow)}
+h2{font-size:16.5px;margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+h2 small{font-weight:400;color:var(--muted);font-size:12.5px}
+.job{border-top:1px solid var(--border);padding:12px 0}.job:first-of-type{border-top:0;padding-top:4px}
+.job.is-applied{opacity:.62}
+.job.is-dismissed{display:none!important}
+.t{font-weight:600;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.meta{color:var(--muted);font-size:13px;margin-top:3px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.tag{display:inline-block;border-radius:5px;padding:1px 7px;font-size:11.5px;background:var(--tag-bg);color:var(--tag-fg);font-weight:600}
+.tag.y{background:var(--warn-bg);color:var(--warn-fg)}
+.tag.tier{background:var(--chip-bg);color:var(--chip-fg)}
+.tag.jid{background:var(--chip-bg);color:var(--muted);font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.tag.fit{background:rgba(37,99,235,.1);color:var(--accent);font-weight:500}
+.resume-row{margin-top:7px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.lane-badge{display:inline-flex;align-items:center;gap:6px;border-radius:6px;padding:3px 9px;
+            font-size:12px;font-weight:600;border:1px solid transparent}
+.lane-A{background:#dbeafe;color:#1e40af;border-color:#bfdbfe}
+.lane-B{background:#fef3c7;color:#92400e;border-color:#fde68a}
+.lane-C{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
+.lane-D{background:#d1fae5;color:#065f46;border-color:#a7f3d0}
+.lane-badge code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:500;
+                 background:rgba(255,255,255,.72);color:#111827;padding:1px 5px;border-radius:4px}
+.repos{font-size:12.5px;color:var(--muted);margin-top:5px}
+.repos a{color:var(--accent);text-decoration:none;font-weight:500}
+.repos a:hover{text-decoration:underline}
+.actions{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:9px;align-items:center}
+a.b,button.b{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;border-radius:7px;
+    border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:12.5px;
+    background:var(--card);cursor:pointer;font-family:inherit;font-weight:500}
+a.b:hover,button.b:hover{background:var(--soft)}
+a.b.apply{background:var(--accent);border-color:var(--accent);color:#fff}
+a.b.apply:hover{background:var(--accent-h)}
+button.b.ref{background:var(--tag-bg);border-color:rgba(16,185,129,.35);color:var(--tag-fg)}
+button.b.dm{background:rgba(37,99,235,.08);border-color:rgba(37,99,235,.25);color:var(--accent)}
+button.b.mini{font-size:12px;padding:4px 9px;color:var(--muted)}
+button.b.mini.done{background:var(--tag-bg);color:var(--tag-fg);border-color:rgba(16,185,129,.4)}
+.people{margin-top:10px;padding-top:9px;border-top:1px dashed var(--border);font-size:12.5px;color:var(--muted)}
+.none{color:var(--muted);font-size:13.5px}.err{color:#dc2626;font-size:13.5px}
+.toast{position:fixed;bottom:18px;right:18px;background:#0f172a;color:#fff;padding:9px 14px;
+       border-radius:8px;font-size:13px;font-weight:500;box-shadow:0 8px 20px rgba(0,0,0,.22);
+       opacity:0;pointer-events:none;transition:opacity .18s;z-index:50}
+.toast.show{opacity:1}
+</style></head><body><main><div class='topbar'><div><h1>New job alerts</h1><p class='sub'>Newest first. Click Apply as early as you can. &middot; Updated 2026-12-10 21:06</p></div><div class='top-actions'><button type='button' class='btn-top' id='sync-cli-btn' style='display:none'>Copy CLI Sync</button><button type='button' class='btn-top' id='theme-btn'>Dark Mode</button></div></div><div class='profile-bar'><span><strong>Yash Sudheer Dixit</strong> &middot; B.Tech CSE (AI), G.H. Raisoni College of Engineering, Nagpur (Graduated June 2026, 7.26 CGPA / 65.1%)</span><div class='profile-links'><a href='https://github.com/yashsudheerdixit' target='_blank' rel='noopener'>GitHub</a><a href='https://nats.education.gov.in/' target='_blank' rel='noopener'>NATS 2.0 Portal</a><a href='alerts.html'>Alerts Feed</a></div></div><div class='kpis'><div class='kpi'><div class='kpi-v'>0</div><div class='kpi-l'>Eligible Roles</div></div><div class='kpi'><div class='kpi-v'>0</div><div class='kpi-l'>Fresh (&le;48h Priority)</div></div><div class='kpi'><div class='kpi-v'>0</div><div class='kpi-l'>Remote / WFH</div></div><div class='kpi'><div class='kpi-v' id='kpi-applied'>0</div><div class='kpi-l'>Applied in Pipeline</div></div></div><div class='sprint'><span id='sprint-txt'>30-Day Sprint: 0 applied (0% of 5/day target)</span><div class='prog-wrap'><div class='prog-bar' id='sprint-bar'></div></div><span style='color:var(--muted)'>Rule: Apply within 24h + message 2 alumni/recruiters per role</span></div><div class='toolbar'><div class='search-row'><input id='search-in' class='search-in' type='search' placeholder='Search role, company, location, skill, or ID...'><select id='sort-sel' class='sort-sel'><option value='priority'>Sort: Priority (Fresh + Location)</option><option value='newest'>Sort: Newest First</option><option value='company'>Sort: Company A&ndash;Z</option></select></div><div class='filters'><button type='button' class='pill active' data-filter='all'>All <span class='cnt'>(0)</span></button><button type='button' class='pill' data-lane='A'>Resume A (SDE/AI) <span class='cnt'>(0)</span></button><button type='button' class='pill' data-lane='B'>Resume B (QA/IT) <span class='cnt'>(0)</span></button><button type='button' class='pill' data-lane='C'>Resume C (Data/ML) <span class='cnt'>(0)</span></button><button type='button' class='pill' data-lane='D'>Resume D (Presales/GTM) <span class='cnt'>(0)</span></button><button type='button' class='pill remote' data-filter='remote'>Remote Only <span class='cnt'>(0)</span></button><button type='button' class='pill fresh' data-filter='fresh'>Fresh &le;48h <span class='cnt'>(0)</span></button><button type='button' class='pill portals' data-filter='portals'>Direct Portals <span class='cnt'>(1)</span></button><span class='vis-count' id='vis-count'></span></div></div><div id='sections-wrap'><section data-sec='1' data-has-jobs='0' data-portal='1' data-sec-search='nats 2.0 apprentice government india trainee it'><h2>NATS 2.0 National Apprenticeship Portal <small>Resume B (IT Apprentice / GET)</small></h2><div class='none'>Official Govt. of India NATS portal for 2026 B.Tech graduates &mdash; <a href='https://nats.education.gov.in/' target='_blank' rel='noopener'>Open NATS 2.0 Student Portal</a></div></section><section data-sec='1' data-has-jobs='0' data-portal='0' data-sec-search='no alerts yet '><h2>No alerts yet <small></small></h2><div class='none'>No matching jobs in this period.</div><div class="people">Ask for a referral (opens LinkedIn):<br></div></section></div><div id='toast' class='toast'></div><script>
+(function(){
+  var STORAGE_KEY = 'yash_job_alert_state_v1';
+  var THEME_KEY = 'yash_job_alert_theme';
+  var state = {applied: {}, dismissed: {}};
+  try {
+    var raw = localStorage.getItem(STORAGE_KEY);
+    if(raw){ state = JSON.parse(raw) || {applied:{}, dismissed:{}}; }
+  } catch(e){}
+  state.applied = state.applied || {};
+  state.dismissed = state.dismissed || {};
+
+  function saveLocal(){
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e){}
+  }
+
+  // Theme toggle
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem(THEME_KEY); } catch(e){}
+  if(savedTheme === 'dark'){ document.documentElement.setAttribute('data-theme', 'dark'); }
+  var themeBtn = document.getElementById('theme-btn');
+  function syncThemeLabel(){
+    if(!themeBtn) return;
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeBtn.textContent = dark ? 'Light Mode' : 'Dark Mode';
+  }
+  syncThemeLabel();
+  if(themeBtn){
+    themeBtn.addEventListener('click', function(){
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if(dark){ document.documentElement.removeAttribute('data-theme'); }
+      else { document.documentElement.setAttribute('data-theme', 'dark'); }
+      try { localStorage.setItem(THEME_KEY, dark ? 'light' : 'dark'); } catch(e){}
+      syncThemeLabel();
+    });
+  }
+
+  var activeLane = 'ALL';
+  var remoteOnly = false;
+  var freshOnly = false;
+  var portalsOnly = false;
+  var searchText = '';
+
+  var jobs = Array.prototype.slice.call(document.querySelectorAll('.job'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[data-sec]'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var visEl = document.getElementById('vis-count');
+  var searchIn = document.getElementById('search-in');
+  var sortSel = document.getElementById('sort-sel');
+  var toastEl = document.getElementById('toast');
+  var kpiApplied = document.getElementById('kpi-applied');
+  var sprintTxt = document.getElementById('sprint-txt');
+  var sprintBar = document.getElementById('sprint-bar');
+  var syncBtn = document.getElementById('sync-cli-btn');
+  var mainEl = document.getElementById('sections-wrap');
+
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  function refreshPipelineUI(){
+    var appliedCount = Object.keys(state.applied).length;
+    var dismissedCount = Object.keys(state.dismissed).length;
+    jobs.forEach(function(el){
+      var uid = el.dataset.uid;
+      el.classList.toggle('is-applied', !!state.applied[uid]);
+      el.classList.toggle('is-dismissed', !!state.dismissed[uid]);
+      var appBtn = el.querySelector('button[data-act="applied"]');
+      if(appBtn){
+        appBtn.classList.toggle('done', !!state.applied[uid]);
+        appBtn.textContent = state.applied[uid] ? 'Applied' : 'Mark Applied';
+      }
+    });
+    if(kpiApplied){ kpiApplied.textContent = appliedCount; }
+    if(sprintTxt){
+      var pct = Math.min(100, Math.round((appliedCount / 5) * 100));
+      sprintTxt.textContent = '30-Day Sprint: ' + appliedCount + ' applied (' + pct + '% of 5/day target)';
+      if(sprintBar){ sprintBar.style.width = pct + '%'; }
+    }
+    if(syncBtn){
+      var totalPending = appliedCount + dismissedCount;
+      syncBtn.style.display = totalPending > 0 ? '' : 'none';
+      syncBtn.textContent = 'Copy CLI Sync (' + totalPending + ')';
+    }
+  }
+
+  function applyFilter(){
+    var shown = 0;
+    var q = searchText.trim().toLowerCase();
+    jobs.forEach(function(el){
+      if(portalsOnly){ el.style.display = 'none'; return; }
+      var uid = el.dataset.uid;
+      if(state.dismissed[uid]){ el.style.display = 'none'; return; }
+      var laneOk = (activeLane === 'ALL') || (el.dataset.lane === activeLane);
+      var remOk = (!remoteOnly) || (el.dataset.remote === '1');
+      var frOk = (!freshOnly) || (el.dataset.fresh === '1');
+      var qOk = (!q) || ((el.dataset.search || '').indexOf(q) !== -1);
+      var ok = laneOk && remOk && frOk && qOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+
+    sections.forEach(function(sec){
+      var isPortal = sec.dataset.portal === '1';
+      var hasJobs = sec.dataset.hasJobs === '1';
+      if(portalsOnly){
+        var pMatch = isPortal && ((!q) || ((sec.dataset.secSearch || '').indexOf(q) !== -1));
+        sec.style.display = pMatch ? '' : 'none';
+        return;
+      }
+      if(!hasJobs){
+        var showEmpty = (activeLane === 'ALL' && !remoteOnly && !freshOnly && ((!q) || ((sec.dataset.secSearch || '').indexOf(q) !== -1)));
+        sec.style.display = showEmpty ? '' : 'none';
+        return;
+      }
+      var secJobs = sec.querySelectorAll('.job');
+      var vis = 0;
+      for(var i=0;i<secJobs.length;i++){
+        if(secJobs[i].style.display !== 'none') vis++;
+      }
+      sec.style.display = vis > 0 ? '' : 'none';
+    });
+
+    pills.forEach(function(p){
+      if(p.dataset.filter === 'all'){
+        p.classList.toggle('active', activeLane === 'ALL' && !remoteOnly && !freshOnly && !portalsOnly);
+      } else if(p.dataset.filter === 'remote'){
+        p.classList.toggle('active', remoteOnly);
+      } else if(p.dataset.filter === 'fresh'){
+        p.classList.toggle('active', freshOnly);
+      } else if(p.dataset.filter === 'portals'){
+        p.classList.toggle('active', portalsOnly);
+      } else if(p.dataset.lane){
+        p.classList.toggle('active', !portalsOnly && p.dataset.lane === activeLane);
+      }
+    });
+
+    if(visEl){
+      visEl.textContent = portalsOnly ? 'Showing Direct Portals & NATS' : ('Showing ' + shown + ' of ' + jobs.length + ' job(s)');
+    }
+  }
+
+  function applySort(){
+    if(!sortSel || !mainEl) return;
+    var mode = sortSel.value;
+    var jobSecs = sections.filter(function(s){ return s.dataset.hasJobs === '1'; });
+    jobSecs.forEach(function(sec){
+      var cards = Array.prototype.slice.call(sec.querySelectorAll('.job'));
+      cards.sort(function(a, b){
+        if(mode === 'newest'){
+          return parseFloat(a.dataset.age || '99999') - parseFloat(b.dataset.age || '99999');
+        }
+        return parseInt(a.dataset.prio || '0', 10) - parseInt(b.dataset.prio || '0', 10);
+      });
+      var ppl = sec.querySelector('.people');
+      cards.forEach(function(c){ sec.insertBefore(c, ppl); });
+    });
+    jobSecs.sort(function(a, b){
+      if(mode === 'company'){
+        return (a.dataset.company || '').localeCompare(b.dataset.company || '');
+      }
+      if(mode === 'newest'){
+        return parseFloat(a.dataset.minAge || '99999') - parseFloat(b.dataset.minAge || '99999');
+      }
+      return parseInt(a.dataset.origIdx || '0', 10) - parseInt(b.dataset.origIdx || '0', 10);
+    });
+    var emptySecs = sections.filter(function(s){ return s.dataset.hasJobs !== '1'; });
+    jobSecs.concat(emptySecs).forEach(function(s){ mainEl.appendChild(s); });
+  }
+
+  pills.forEach(function(p){
+    p.addEventListener('click', function(){
+      if(p.dataset.filter === 'all'){
+        activeLane = 'ALL'; remoteOnly = false; freshOnly = false; portalsOnly = false;
+      } else if(p.dataset.filter === 'remote'){
+        portalsOnly = false; remoteOnly = !remoteOnly;
+      } else if(p.dataset.filter === 'fresh'){
+        portalsOnly = false; freshOnly = !freshOnly;
+      } else if(p.dataset.filter === 'portals'){
+        portalsOnly = !portalsOnly;
+      } else if(p.dataset.lane){
+        portalsOnly = false;
+        activeLane = (activeLane === p.dataset.lane) ? 'ALL' : p.dataset.lane;
+      }
+      applyFilter();
+    });
+  });
+
+  if(searchIn){
+    searchIn.addEventListener('input', function(){
+      searchText = searchIn.value || '';
+      applyFilter();
+    });
+  }
+  if(sortSel){
+    sortSel.addEventListener('change', function(){ applySort(); applyFilter(); });
+  }
+
+  function copyString(text, label){
+    function done(){ showToast(label || 'Copied to clipboard!'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text); done();
+    }
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  if(syncBtn){
+    syncBtn.addEventListener('click', function(){
+      var appIds = Object.keys(state.applied);
+      var disIds = Object.keys(state.dismissed);
+      var cmds = [];
+      if(appIds.length) cmds.push('python3 job_alert.py applied ' + appIds.join(' '));
+      if(disIds.length) cmds.push('python3 job_alert.py dismiss ' + disIds.join(' '));
+      copyString(cmds.join(' && '), 'Copied CLI sync command!');
+    });
+  }
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('button');
+    if(!btn) return;
+    if(btn.dataset.act){
+      var card = btn.closest('.job');
+      var uid = card && card.dataset.uid;
+      if(!uid) return;
+      if(btn.dataset.act === 'applied'){
+        if(state.applied[uid]) delete state.applied[uid];
+        else state.applied[uid] = true;
+        saveLocal(); refreshPipelineUI(); applyFilter();
+        showToast(state.applied[uid] ? 'Marked applied (' + uid + ')' : 'Unmarked (' + uid + ')');
+      } else if(btn.dataset.act === 'dismiss'){
+        state.dismissed[uid] = true;
+        saveLocal(); refreshPipelineUI(); applyFilter();
+        showToast('Dismissed ' + uid + ' (use Copy CLI Sync to persist)');
+      }
+      return;
+    }
+    if(btn.dataset.copy){
+      copyString(btn.dataset.copy, btn.dataset.copiedLabel || 'Copied!');
+    }
+  });
+
+  refreshPipelineUI();
+  applyFilter();
+})();
+</script></main></body></html>
