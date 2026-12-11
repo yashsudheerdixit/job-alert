@@ -733,9 +733,51 @@ def fetch_greenhouse(src, ctx):
             for j in data.get("jobs") or []]
 
 
+COUNTRY_CODE_TRAP = {
+    "US": "United States", "CA": "Canada", "GB": "United Kingdom", "UK": "United Kingdom",
+    "AU": "Australia", "NZ": "New Zealand", "SG": "Singapore", "JP": "Japan",
+    "PH": "Philippines", "DE": "Germany", "FR": "France", "NL": "Netherlands",
+    "IE": "Ireland", "ES": "Spain", "IT": "Italy", "PL": "Poland", "SE": "Sweden",
+    "CH": "Switzerland", "BR": "Brazil", "MX": "Mexico", "AE": "UAE", "SA": "Saudi Arabia",
+    "KR": "South Korea", "TW": "Taiwan", "HK": "Hong Kong", "ID": "Indonesia",
+    "MY": "Malaysia", "TH": "Thailand", "VN": "Vietnam", "IL": "Israel",
+}
+
+
+def _norm_country_hint(val):
+    s = (val or "").strip()
+    if not s:
+        return ""
+    up = s.upper()
+    if up == "IN":
+        return "India"
+    return COUNTRY_CODE_TRAP.get(up, s)
+
+
 def detail_greenhouse(src, job):
     d = http(f"https://{src['api']}/v1/boards/{src['slug']}/jobs/{job['id']}")
-    return html_to_text(html.unescape(d.get("content") or "")), ""
+    meta_bits = []
+    for m in d.get("metadata") or []:
+        if not isinstance(m, dict):
+            continue
+        k = (m.get("name") or "").strip()
+        v = m.get("value")
+        if k and v and re.search(r"country|region|location|remote|workplace|timezone|eligibility", k, re.I):
+            val_s = ", ".join(str(x) for x in v) if isinstance(v, list) else str(v)
+            meta_bits.append(f"{k}: {val_s}")
+    loc_name = ((d.get("location") or {}).get("name") or "").strip()
+    off_names = [o.get("name") or "" for o in d.get("offices") or [] if isinstance(o, dict) and o.get("name")]
+    new_loc = ""
+    if loc_name and _is_ambiguous_remote(job.get("location", "")) and NON_INDIA_LOC_RE.search(loc_name):
+        new_loc = loc_name
+    elif off_names and _is_ambiguous_remote(job.get("location", "")) and not _has_india(job.get("location", "")):
+        off_str = " | ".join(off_names)
+        if NON_INDIA_LOC_RE.search(off_str) and not _has_india(off_str):
+            new_loc = f"{job.get('location', '')} ({off_str})".strip()
+    body = html_to_text(html.unescape(d.get("content") or ""))
+    if meta_bits:
+        body = " | ".join(meta_bits) + "\n" + body
+    return body, new_loc
 
 
 def fetch_lever(src, ctx):
@@ -743,7 +785,13 @@ def fetch_lever(src, ctx):
     out = []
     for j in data if isinstance(data, list) else []:
         cats = j.get("categories") or {}
-        locs = cats.get("allLocations") or [cats.get("location") or ""]
+        locs = list(cats.get("allLocations") or [cats.get("location") or ""])
+        c_hint = _norm_country_hint(j.get("country"))
+        if c_hint and not any(c_hint.lower() in x.lower() for x in locs if x):
+            locs.append(c_hint)
+        if (j.get("workplaceType") or "").strip().lower() == "remote":
+            if not any(REMOTE_WORD_RE.search(x) for x in locs if x):
+                locs.append("Remote")
         text = " ".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""] +
                         [f"{l.get('text', '')} {html_to_text(l.get('content'))}" for l in j.get("lists") or []])
         created = j.get("createdAt")
@@ -760,8 +808,13 @@ def fetch_ashby(src, ctx):
         if j.get("isListed") is False:
             continue
         locs = [j.get("location") or ""] + [s.get("location") or "" for s in j.get("secondaryLocations") or []]
-        if j.get("isRemote"):
-            locs.append("Remote")
+        postal = (j.get("address") or {}).get("postalAddress") or {}
+        c_hint = _norm_country_hint(postal.get("addressCountry"))
+        if c_hint and not any(c_hint.lower() in x.lower() for x in locs if x):
+            locs.append(c_hint)
+        if j.get("isRemote") or (j.get("workplaceType") or "").strip().lower() == "remote":
+            if not any(REMOTE_WORD_RE.search(x) for x in locs if x):
+                locs.append("Remote")
         out.append(mkjob(j["id"], j.get("title"), ", ".join(l for l in locs if l), j.get("jobUrl"),
                          posted=parse_iso(j.get("publishedAt")), text=j.get("descriptionPlain") or ""))
     return out
@@ -775,7 +828,8 @@ def fetch_smartrecruiters(src, ctx):
         content = data.get("content") or []
         for j in content:
             loc = j.get("location") or {}
-            where = ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x)
+            c_name = _norm_country_hint(loc.get("country"))
+            where = ", ".join(x for x in (loc.get("city"), loc.get("region"), c_name) if x)
             if loc.get("remote"):
                 where = (where + ", Remote").strip(", ")
             out.append(mkjob(j["id"], j.get("name"), where,
@@ -918,13 +972,15 @@ NON_INDIA_LOC_RE = re.compile(
     r"\b(?:u\.?s\.?a?\.?|united\s+states|canada|u\.?k\.?|united\s+kingdom|england|"
     r"scotland|ireland|germany|france|netherlands|holland|spain|italy|poland|"
     r"sweden|switzerland|austria|belgium|denmark|norway|finland|portugal|"
-    r"czech|romania|europe|eu|emea|mea|ksa|saudi|saudi\s+arabia|riyadh|"
-    r"middle\s+east|latam|latin\s+america|north\s+america|americas|amer|"
-    r"australia|new\s+zealand|japan|singapore|korea|china|taiwan|hong\s+kong|"
+    r"czech|romania|europe|european\s+union|eu|emea|mea|ksa|saudi|saudi\s+arabia|riyadh|"
+    r"middle\s+east|latam|latin\s+america|north\s+america|americas|amer|anz|apj|"
+    r"australia|new\s+zealand|japan|singapore|korea|south\s+korea|china|taiwan|hong\s+kong|"
     r"brazil|mexico|argentina|colombia|israel|uae|dubai|philippines|vietnam|"
     r"thailand|indonesia|malaysia|san\s+francisco|new\s+york|seattle|austin|"
     r"boston|chicago|los\s+angeles|bay\s+area|london|berlin|dublin|toronto|"
-    r"vancouver|amsterdam|paris|sydney|melbourne|tokyo)\b",
+    r"vancouver|amsterdam|paris|sydney|melbourne|brisbane|perth|adelaide|"
+    r"auckland|wellington|tokyo|osaka|manila|cebu|seoul|taipei|bangkok|"
+    r"jakarta|kuala\s+lumpur)\b",
     re.I,
 )
 US_STATE_CODE_RE = re.compile(
@@ -991,11 +1047,31 @@ US_AUTH_TRAP_RE = re.compile(
 )
 US_401K_RE = re.compile(r"\b401\s*\(?k\)?\b", re.I)
 NON_INDIA_LOCK_RE = re.compile(
-    r"\b(?:eu|europe|emea|mea|ksa|saudi|u\.?\s*k\.?|canada|latam|americas|australia|singapore|germany)[- ]only\b"
-    r"|\b(?:must|required\s+to)\s+(?:reside|be\s+located|live|be\s+based|have\s+the\s+right\s+to\s+work|be\s+authorized\s+to\s+work)\s+"
-    r"in\s+(?:the\s+)?(?:eu|europe|emea|mea|ksa|saudi\s+arabia|u\.?\s*k\.?|united\s+kingdom|canada|germany|france|ireland|netherlands|australia|singapore|latam|north\s+america)\b"
-    r"|\bright\s+to\s+work\s+in\s+(?:the\s+)?(?:u\.?\s*k\.?|eu|europe|european\s+union|ireland|germany|canada|australia)\b"
-    r"|\b(?:excluding|excl\.?|not\s+open\s+to|outside)\s+india\b",
+    r"\b(?:us|u\.?\s*s\.?|uk|u\.?\s*k\.?|eu|europe|european\s+union|emea|mea|ksa|saudi|"
+    r"saudi\s+arabia|canada|latam|americas|anz|apj|australia|singapore|japan|"
+    r"philippines|new\s+zealand|germany)[- ]only\b"
+    r"|\b(?:only\s+(?:open|available|hiring)\s+(?:in|to|for)|hiring\s+(?:only\s+)?in|"
+    r"candidates\s+(?:based|located|residing)\s+in|open\s+only\s+to\s+residents\s+of|"
+    r"restricted\s+to)\s+(?:the\s+)?(?:u\.?\s*s\.?|united\s+states|u\.?\s*k\.?|united\s+kingdom|"
+    r"eu|europe|european\s+union|emea|mea|ksa|saudi(?:\s+arabia)?|canada|latam|anz|apj|"
+    r"australia|sydney|melbourne|new\s+zealand|auckland|singapore|japan|tokyo|"
+    r"philippines|manila|korea|south\s+korea|taiwan|hong\s+kong|germany|france|ireland|netherlands)\b"
+    r"|\b(?:must|required\s+to|need\s+to|should)\s+(?:reside|be\s+located|live|be\s+based|"
+    r"have\s+the\s+right\s+to\s+work|be\s+authorized\s+to\s+work|be\s+eligible\s+to\s+work)\s+"
+    r"(?:in|within|from)\s+(?:the\s+)?(?:eu|europe|european\s+union|emea|mea|ksa|saudi(?:\s+arabia)?|"
+    r"u\.?\s*k\.?|united\s+kingdom|u\.?\s*s\.?|united\s+states|canada|germany|france|ireland|"
+    r"netherlands|australia|sydney|melbourne|new\s+zealand|auckland|singapore|japan|tokyo|"
+    r"philippines|manila|malaysia|indonesia|thailand|vietnam|korea|taiwan|hong\s+kong|latam|north\s+america|anz|apj)\b"
+    r"|\bright\s+to\s+work\s+in\s+(?:the\s+)?(?:u\.?\s*s\.?|u\.?\s*k\.?|eu|europe|european\s+union|"
+    r"ireland|germany|canada|australia|singapore|japan|philippines|new\s+zealand)\b"
+    r"|\b(?:excluding|excl\.?|not\s+open\s+to|except|outside)\s+india\b",
+    re.I,
+)
+REMOTE_META_NON_INDIA_RE = re.compile(
+    r"(?:^|\n|\|)\s*(?:location|country|region|remote\s*location|based\s+in|located\s+in|work\s+location)\s*:\s*[^\n|]{0,80}"
+    r"\b(?:australia|sydney|melbourne|brisbane|new\s+zealand|auckland|singapore|japan|tokyo|"
+    r"philippines|manila|u\.?\s*s\.?|united\s+states|u\.?\s*k\.?|united\s+kingdom|canada|"
+    r"germany|france|eu|europe|european\s+union|emea|mea|ksa|saudi|latam|anz|apj)\b",
     re.I,
 )
 IRRELEVANT_JD_RE = re.compile(
@@ -1091,22 +1167,21 @@ def _is_ambiguous_remote(loc):
 
 
 def location_rank(loc):
-    """Priority: 0 Global Remote open to India > 1 India Remote/WFH >
+    """Priority: 0 Global/APAC Remote open to India > 1 India Remote/WFH >
     2 BLR/Pune/Hyd/Noida-NCR > 3 Rest of India > 4 Other."""
     if not loc:
         return 4
     has_ind = _has_india(loc)
     has_rem = bool(REMOTE_WORD_RE.search(loc))
-    if has_rem and not has_ind and not NON_INDIA_LOC_RE.search(loc) and not US_STATE_CODE_RE.search(loc):
-        return 0
-    if has_rem and has_ind:
+    non_ind = bool(NON_INDIA_LOC_RE.search(loc) or US_STATE_CODE_RE.search(loc))
+    if has_rem and has_ind and not _remote_trap_in_location(loc):
         return 1
+    if has_rem and not has_ind and not non_ind:
+        return 0
     if any(has_phrase(loc, c) for c in TIER1_HUB_CITIES):
         return 2
     if has_ind:
         return 3
-    if has_rem:
-        return 0
     return 4
 
 
@@ -1177,10 +1252,28 @@ def why_you_fit(job):
     return f"AI/RAG demos + Capgemini Buildathon leadership ({repo_names})"
 
 
+def _is_fresh_72h(j):
+    h = j.get("age_h")
+    return h is not None and h <= 72
+
+
+def _freshness_flag(j):
+    h = j.get("age_h")
+    if h is not None and h <= 48:
+        return "fresh_48h"
+    if h is not None and h <= 72:
+        return "fresh_72h"
+    return "older_72h_quick_apply"
+
+
 def top5_apply_first(jobs):
-    """Build balanced Top 5 queue: 1 Stretch + 2 Realistic + 2 Safe (prioritizing fresh/location,
-    diverse companies/titles, and clean backfill when fewer Safe ATS roles exist)."""
+    """Build balanced Top 5 queue:
+    - Prioritize <=72h fresh roles strictly ahead of >72h listings (older >72h only backfills if <5 fresh roles exist).
+    - Enforce >=2 verified India-eligible Remote roles whenever >=2 qualify (preferring <=72h fresh Remote first).
+    - Preserve balanced band mix (1 Stretch + 2 Realistic + 2 Safe) and dedup & vs and titles."""
     ordered = sorted(jobs, key=job_sort_key)
+    fresh_pool = [j for j in ordered if _is_fresh_72h(j)]
+    older_pool = [j for j in ordered if not _is_fresh_72h(j)]
     quotas = {"Stretch": 1, "Realistic": 2, "Safe": 2}
     picked, picked_ids, picked_ct = [], set(), set()
 
@@ -1190,6 +1283,8 @@ def top5_apply_first(jobs):
         return s
 
     def _try_add(j):
+        if len(picked) >= 5:
+            return False
         uid = j.get("uid") or j["id"]
         ct = (norm_name(j.get("company") or ""), _title_dedup_key(j.get("title") or ""))
         if uid in picked_ids or ct in picked_ct:
@@ -1199,17 +1294,70 @@ def top5_apply_first(jobs):
         picked_ct.add(ct)
         return True
 
+    def _band_count(band):
+        return sum(1 for x in picked if x.get("band") == band)
+
+    def _remote_count():
+        return sum(1 for x in picked if x.get("is_remote"))
+
+    # 1) Pick up to 2 <=72h fresh Remote roles within band quotas
+    for j in fresh_pool:
+        if _remote_count() >= 2 or len(picked) >= 5:
+            break
+        b = j.get("band") or "Realistic"
+        if j.get("is_remote") and _band_count(b) < quotas.get(b, 2):
+            _try_add(j)
+
+    # 1b) If >=2 distinct <=72h Remote roles exist and band caps limited them, still include >=2 Remote
+    if _remote_count() < 2:
+        for j in fresh_pool:
+            if _remote_count() >= 2 or len(picked) >= 5:
+                break
+            if j.get("is_remote"):
+                _try_add(j)
+
+    # 2) Fill remaining balanced band mix (1 Stretch + 2 Realistic + 2 Safe) from <=72h fresh roles ONLY
     for band in ("Stretch", "Realistic", "Safe"):
         need = quotas[band]
-        for j in ordered:
-            if len([x for x in picked if x.get("band") == band]) >= need:
+        for j in fresh_pool:
+            if _band_count(band) >= need or len(picked) >= 5:
                 break
             if j.get("band") == band:
                 _try_add(j)
-    for j in ordered:
+
+    # 3) Backfill any remaining slots from <=72h fresh roles before considering >72h
+    for j in fresh_pool:
         if len(picked) >= 5:
             break
         _try_add(j)
+
+    # 4) Only if fewer than 5 distinct <=72h fresh roles exist, fill from >72h pool (Remote-first, then bands)
+    if len(picked) < 5:
+        if _remote_count() < 2:
+            for j in older_pool:
+                if _remote_count() >= 2 or len(picked) >= 5:
+                    break
+                b = j.get("band") or "Realistic"
+                if j.get("is_remote") and _band_count(b) < quotas.get(b, 2):
+                    _try_add(j)
+            if _remote_count() < 2:
+                for j in older_pool:
+                    if _remote_count() >= 2 or len(picked) >= 5:
+                        break
+                    if j.get("is_remote"):
+                        _try_add(j)
+        for band in ("Stretch", "Realistic", "Safe"):
+            need = quotas[band]
+            for j in older_pool:
+                if _band_count(band) >= need or len(picked) >= 5:
+                    break
+                if j.get("band") == band:
+                    _try_add(j)
+        for j in older_pool:
+            if len(picked) >= 5:
+                break
+            _try_add(j)
+
     return picked[:5]
 
 
@@ -1232,10 +1380,13 @@ def apply_classification(job, company_name="", text="", force_lane=None):
             "repos": [{"name": r["name"], "slug": r["slug"], "url": r["url"]} for r in repos],
         }
     job.update(cls)
-    rank = location_rank(job.get("location", ""))
+    loc = job.get("location", "")
+    rank = location_rank(loc)
     job["loc_rank"] = rank
     job["loc_tier_label"] = LOC_TIER_LABELS.get(rank, "Other")
-    job["is_remote"] = rank in (0, 1)
+    job["is_remote"] = (rank in (0, 1)) and not _remote_trap_in_location(loc, job.get("title", ""))
+    job["is_fresh_72h"] = _is_fresh_72h(job)
+    job["freshness_flag"] = _freshness_flag(job)
     job["band"] = classify_band(comp, job.get("title", ""), job["lane"])
     job["why_you_fit"] = why_you_fit(job)
     return job
@@ -1247,9 +1398,12 @@ def job_sort_key(j):
         fresh = 0
     elif h is not None and h <= 48:
         fresh = 1
-    else:
+    elif h is not None and h <= 72:
         fresh = 2
-    return (fresh, j.get("loc_rank", location_rank(j.get("location", ""))), h if h is not None else 1e9)
+    else:
+        fresh = 3
+    rem_boost = 0 if j.get("is_remote") else 1
+    return (fresh, rem_boost, j.get("loc_rank", location_rank(j.get("location", ""))), h if h is not None else 1e9)
 
 
 def expand_place(p):
@@ -1268,12 +1422,16 @@ def strict_place_match(loc, wanted):
 
 TITLE_PAREN_COUNTRY_RE = re.compile(
     r"\(([^)]*\b(?:u\.?\s*s\.?\s*a?\.?|united\s+states|canada|u\.?\s*k\.?|united\s+kingdom|"
-    r"germany|france|ireland|netherlands|spain|poland|europe|eu|emea|mea|ksa|saudi|"
-    r"middle\s+east|latam|australia|singapore|japan)\b[^)]*)\)",
+    r"germany|france|ireland|netherlands|spain|poland|europe|european\s+union|eu|emea|mea|"
+    r"ksa|saudi(?:\s+arabia)?|riyadh|middle\s+east|latam|anz|apj|australia|sydney|melbourne|"
+    r"brisbane|new\s+zealand|auckland|singapore|japan|tokyo|philippines|manila|korea|seoul|"
+    r"taiwan|hong\s+kong|malaysia|indonesia|thailand|vietnam|uae|dubai)\b[^)]*)\)",
     re.I,
 )
 TITLE_REGION_SUFFIX_RE = re.compile(
-    r"(?:,|\s[-–—|]\s)\s*(?:u\.?\s*s\.?|u\.?\s*k\.?|eu|emea|mea|ksa|saudi|latam|anz|north\s+america)\s*$",
+    r"(?:,|\s[-–—|]\s)\s*(?:u\.?\s*s\.?|u\.?\s*k\.?|eu|emea|mea|ksa|saudi|latam|anz|apj|"
+    r"north\s+america|australia|singapore|japan|philippines|sydney|melbourne|tokyo|manila|"
+    r"canada|germany|france|ireland)\s*$",
     re.I,
 )
 
@@ -1293,7 +1451,7 @@ def _remote_trap_in_location(loc, title=""):
 
 
 def remote_trap_reason(loc, text, title=""):
-    """Detect Remote jobs locked to US, EU, or non-India countries."""
+    """Detect Remote jobs locked to US, EU, ANZ, or non-India countries."""
     if _remote_trap_in_location(loc, title):
         return "non-india-location"
     if not text:
@@ -1307,6 +1465,9 @@ def remote_trap_reason(loc, text, title=""):
         return "us-work-auth"
     if NON_INDIA_LOCK_RE.search(text):
         return "non-india-lock"
+    m_meta = REMOTE_META_NON_INDIA_RE.search(text)
+    if m_meta and not _has_india(m_meta.group(0)):
+        return "non-india-meta"
     if US_401K_RE.search(text) and not _has_india(text):
         return "us-401k-role"
     return None
@@ -1433,7 +1594,7 @@ def enrich(src, jobs, profile, state):
         ckey = f"{src['key']}|{j['id']}"
         with _state_lock:
             cached = state["details"].get(ckey)
-        if cached and cached.get("v") == 3:
+        if cached and cached.get("v") == 4:
             j["min_years"] = cached.get("y")
             j["jd_reject"] = cached.get("rej")
             if cached.get("loc"):
@@ -1449,7 +1610,7 @@ def enrich(src, jobs, profile, state):
             j["_cached_lane"] = cls["lane"]
             with _state_lock:
                 state["details"][ckey] = {
-                    "v": 3, "y": j["min_years"], "loc": "", "rej": j["jd_reject"],
+                    "v": 4, "y": j["min_years"], "loc": "", "rej": j["jd_reject"],
                     "lane": cls["lane"], "t": int(time.time()),
                 }
             j["text"] = None
@@ -1459,7 +1620,7 @@ def enrich(src, jobs, profile, state):
         ckey = f"{src['key']}|{j['id']}"
         with _state_lock:
             cached = state["details"].get(ckey)
-        if cached and cached.get("v") == 3:
+        if cached and cached.get("v") == 4:
             continue
         multi = is_multi_location(j["location"])
         ambig_remote = _is_ambiguous_remote(j["location"])
@@ -1479,7 +1640,7 @@ def enrich(src, jobs, profile, state):
         j["_cached_lane"] = cls["lane"]
         with _state_lock:
             state["details"][ckey] = {
-                "v": 3, "y": j["min_years"], "loc": locs, "rej": j["jd_reject"],
+                "v": 4, "y": j["min_years"], "loc": locs, "rej": j["jd_reject"],
                 "lane": cls["lane"], "t": int(time.time()),
             }
 
@@ -1508,13 +1669,14 @@ def check_source(src, profile, days, state, only_new, company_name=""):
     strict_dates = bool(profile.get("strict_dates"))
 
     def recent(j, max_days):
+        cap_days = min(max_days, 7)
         if j["age_h"] is not None:
-            return j["age_h"] <= max_days * 24
+            return j["age_h"] <= cap_days * 24
         if strict_dates:
             return False
         # The site doesn't show a date: use when we first saw the job (not on our first look).
         t = None if first else seen.get(j["id"])
-        return not first and (t is None or time.time() - t <= max_days * 86400)
+        return not first and (t is None or time.time() - t <= cap_days * 86400)
 
     if only_new:
         pool = [] if first else [j for j in raw if j["id"] not in seen]
@@ -2291,6 +2453,8 @@ def _job_html(j, profile, company_name="", prio_idx=0):
     cold_dm = build_cold_dm(j, comp, profile)
 
     tags = f'<span class="tag">{e(age_label(j))}</span>'
+    if not _is_fresh_72h(j):
+        tags += '<span class="tag y">Older 72h+ &middot; Quick Apply</span>'
     if j.get("loc_tier_label"):
         tags += f'<span class="tag tier">{e(j["loc_tier_label"])}</span>'
     if j.get("min_years") is not None:
@@ -2355,6 +2519,7 @@ def write_results_html(path, heading, subtitle, blocks, profile):
     lane_counts = {k: sum(1 for j in all_jobs if j.get("lane") == k) for k in LANE_ORDER}
     remote_count = sum(1 for j in all_jobs if j.get("is_remote"))
     fresh_count = sum(1 for j in all_jobs if j.get("age_h") is not None and j["age_h"] <= 48)
+    fresh_72_count = sum(1 for j in all_jobs if _is_fresh_72h(j))
     portals_count = sum(1 for b in without if b.get("unsupported")) + 1
     updated_at = datetime.now().strftime("%Y-%m-%d %H:%M")
 
@@ -2379,7 +2544,7 @@ def write_results_html(path, heading, subtitle, blocks, profile):
         f"</div></div>",
         f"<div class='kpis'>"
         f"<div class='kpi'><div class='kpi-v'>{len(all_jobs)}</div><div class='kpi-l'>Eligible Roles</div></div>"
-        f"<div class='kpi'><div class='kpi-v'>{fresh_count}</div><div class='kpi-l'>Fresh (&le;48h Priority)</div></div>"
+        f"<div class='kpi'><div class='kpi-v'>{fresh_72_count}</div><div class='kpi-l'>Fresh (&le;72h Priority &middot; {fresh_count} &le;48h)</div></div>"
         f"<div class='kpi'><div class='kpi-v'>{remote_count}</div><div class='kpi-l'>Remote / WFH</div></div>"
         f"<div class='kpi'><div class='kpi-v' id='kpi-applied'>0</div><div class='kpi-l'>Applied in Pipeline</div></div>"
         f"</div>",
@@ -2410,11 +2575,14 @@ def write_results_html(path, heading, subtitle, blocks, profile):
     ]
     top5 = top5_apply_first(all_jobs)
     if top5:
-        parts.append("<section><h2>Top 5 &ldquo;Apply First&rdquo; Queue <small>Balanced Quota: 1 Stretch + 2 Realistic + 2 Safe</small></h2>")
+        parts.append("<section><h2>Top 5 &ldquo;Apply First&rdquo; Queue <small>Fresh &le;72h + Remote-First &middot; 1 Stretch + 2 Realistic + 2 Safe</small></h2>")
         for idx_t, tj in enumerate(top5):
+            older_badge = "" if _is_fresh_72h(tj) else "<span class='tag y'>Older 72h+ &middot; Quick Apply</span>"
+            rem_badge = "<span class='tag tier'>Remote</span>" if tj.get("is_remote") else ""
             parts.append(
                 f"<div class='job'><div class='t'><span>{idx_t + 1}. {e(tj.get('company', ''))} &mdash; {e(tj['title'])}</span>"
                 f"<span class='tag'>{e(age_label(tj))}</span>"
+                f"{older_badge}{rem_badge}"
                 f"<span class='tag tier'>{e(tj.get('band', 'Realistic'))}</span>"
                 f"<span class='lane-badge lane-{e(tj.get('lane', 'A'))}'>{e(tj.get('resume_tag', 'Resume A'))} <code>{e(tj.get('resume_pdf', ''))}</code></span>"
                 f"</div><div class='meta'><span>{e(tj.get('location') or 'Location not shown')}</span> &middot; "
@@ -2468,37 +2636,47 @@ def write_results_html(path, heading, subtitle, blocks, profile):
     with open(path, "w", encoding="utf-8") as f:
         f.write("".join(parts))
     if path == RESULTS_HTML:
+        feed_jobs = [j for j in sorted(all_jobs, key=job_sort_key) if j.get("age_h") is None or j["age_h"] <= 7 * 24]
+        feed_top5 = top5_apply_first(feed_jobs)
+        feed_lane_counts = {k: sum(1 for j in feed_jobs if j.get("lane") == k) for k in LANE_ORDER}
+        feed_remote_count = sum(1 for j in feed_jobs if j.get("is_remote"))
+        feed_fresh48 = sum(1 for j in feed_jobs if j.get("age_h") is not None and j["age_h"] <= 48)
+        feed_fresh72 = sum(1 for j in feed_jobs if _is_fresh_72h(j))
         feed = {
             "updated_at": datetime.now(timezone.utc).isoformat(),
             "candidate": USER_PROFILE,
             "summary": subtitle,
             "counts": {
-                "total": len(all_jobs),
-                "fresh_48h": fresh_count,
-                "remote": remote_count,
-                "by_lane": lane_counts,
+                "total": len(feed_jobs),
+                "fresh_48h": feed_fresh48,
+                "fresh_72h": feed_fresh72,
+                "remote": feed_remote_count,
+                "by_lane": feed_lane_counts,
             },
             "top5_apply_first": [
                 {
                     "uid": j.get("uid"), "title": j.get("title"), "company": j.get("company"),
-                    "location": j.get("location"), "posted": age_label(j), "band": j.get("band"),
-                    "resume_tag": j.get("resume_tag"), "resume_pdf": j.get("resume_pdf"),
-                    "apply_url": j.get("url"), "why_you_fit": j.get("why_you_fit"),
-                    "repos": j.get("repos"),
+                    "location": j.get("location"), "is_remote": bool(j.get("is_remote")),
+                    "posted": age_label(j), "age_hours": j.get("age_h"),
+                    "is_fresh_72h": _is_fresh_72h(j), "freshness_flag": _freshness_flag(j),
+                    "band": j.get("band"), "resume_tag": j.get("resume_tag"),
+                    "resume_pdf": j.get("resume_pdf"), "apply_url": j.get("url"),
+                    "why_you_fit": j.get("why_you_fit"), "repos": j.get("repos"),
                 }
-                for j in top5
+                for j in feed_top5
             ],
             "jobs": [
                 {
                     "uid": j.get("uid"), "title": j.get("title"), "company": j.get("company"),
                     "location": j.get("location"), "loc_tier": j.get("loc_tier_label"),
                     "is_remote": bool(j.get("is_remote")), "posted": age_label(j),
-                    "age_hours": j.get("age_h"), "band": j.get("band"),
+                    "age_hours": j.get("age_h"), "is_fresh_72h": _is_fresh_72h(j),
+                    "freshness_flag": _freshness_flag(j), "band": j.get("band"),
                     "resume_tag": j.get("resume_tag"), "resume_pdf": j.get("resume_pdf"),
                     "apply_url": j.get("url"), "why_you_fit": j.get("why_you_fit"),
                     "matched_keywords": j.get("matched_keywords"), "repos": j.get("repos"),
                 }
-                for j in sorted(all_jobs, key=job_sort_key)
+                for j in feed_jobs
             ],
         }
         save_json(RESULTS_JSON, feed)
@@ -2640,7 +2818,7 @@ def cmd_today(args, cfg):
     if getattr(args, "strict_dates", False):
         profile["strict_dates"] = True
     state = load_state()
-    days = max(1, args.days)
+    days = min(7, max(1, args.days))
     blocks = run_checks(companies, profile, days, state)
     save_state(state)
     total = sum(len(b["jobs"]) for b in blocks)
@@ -2695,7 +2873,7 @@ def cmd_search(args, cfg):
     if not companies:
         return
     state = load_state()
-    days = max(1, args.days)
+    days = min(7, max(1, args.days))
     blocks = run_checks(companies, profile, days, state)
     save_state(state)
     for b in blocks:

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:39:43.820363+00:00",
+  "updated_at": "2026-12-11T20:17:07.910866+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,14 +14,15 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 11,
-    "fresh_48h": 8,
+    "total": 19,
+    "fresh_48h": 11,
+    "fresh_72h": 15,
     "remote": 1,
     "by_lane": {
-      "A": 4,
-      "B": 3,
-      "C": 3,
-      "D": 1
+      "A": 8,
+      "B": 4,
+      "C": 5,
+      "D": 2
     }
   },
   "top5_apply_first": [
@@ -30,7 +31,11 @@
       "title": "Software Engineer - Spark (APAC)",
       "company": "Supabase",
       "location": "Remote, APAC",
-      "posted": "8 hours ago",
+      "is_remote": true,
+      "posted": "yesterday",
+      "age_hours": 33.58260463888889,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -50,15 +55,19 @@
       ]
     },
     {
-      "uid": "3a877101",
-      "title": "Test Engineer",
-      "company": "Texas Instruments",
-      "location": "Bengaluru, Karnataka, India",
+      "uid": "281ddcb1",
+      "title": "Platform Software Engineer (Java & Cloud/DevOps)",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "is_remote": false,
       "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Realistic",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020665",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346271",
       "why_you_fit": "Automated testing, SQL DQ & Linux/K3s projects (Sentinel QE + SQL Warehouse DQ Monitor)",
       "repos": [
         {
@@ -74,39 +83,19 @@
       ]
     },
     {
-      "uid": "538cbc2f",
-      "title": "Machine Learning Engineer",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
+      "uid": "e934438e",
+      "title": "Systems and Solutions Engineer",
+      "company": "Intel",
+      "location": "India, Bangalore",
+      "is_remote": false,
       "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Realistic",
-      "resume_tag": "Resume C",
-      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
-      "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Machine-Learning-Engineer_3171719-1",
-      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (ChurnGuard ML + Medallion Lakehouse ETL)",
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "f08a2756",
-      "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "posted": "today",
-      "band": "Stretch",
       "resume_tag": "Resume D",
       "resume_pdf": "yash_dixit_master_d_presales_gtm_solutions_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10624251/support-engineer-intelligent-document-processing-cors-rapid-solutions",
+      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Systems-and-Solutions-Engineer_JR0289787",
       "why_you_fit": "AI/RAG demos + Capgemini Buildathon leadership (SignalScout + HybridRAG Bench)",
       "repos": [
         {
@@ -122,16 +111,116 @@
       ]
     },
     {
-      "uid": "080436c5",
-      "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
+      "uid": "e762b59e",
+      "title": "Data Operations Analyst",
+      "company": "JPMorgan Chase",
+      "location": "Mumbai, Maharashtra, India | Bengaluru, Karnataka, India",
+      "is_remote": false,
       "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
+      "resume_tag": "Resume C",
+      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
+      "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815430",
+      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (SQL Warehouse DQ Monitor + Medallion Lakehouse ETL)",
+      "repos": [
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        },
+        {
+          "name": "Medallion Lakehouse ETL",
+          "slug": "medallion-lakehouse-etl",
+          "url": "https://github.com/yashsudheerdixit/medallion-lakehouse-etl"
+        }
+      ]
+    },
+    {
+      "uid": "5e0f64e8",
+      "title": "Software Engineer, Security/Privacy",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India",
+      "is_remote": false,
+      "posted": "8 hours ago",
+      "age_hours": 8.596710319166666,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "uid": "e762b59e",
+      "title": "Data Operations Analyst",
+      "company": "JPMorgan Chase",
+      "location": "Mumbai, Maharashtra, India | Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume C",
+      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
+      "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815430",
+      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (SQL Warehouse DQ Monitor + Medallion Lakehouse ETL)",
+      "matched_keywords": [
+        "data analyst"
+      ],
+      "repos": [
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        },
+        {
+          "name": "Medallion Lakehouse ETL",
+          "slug": "medallion-lakehouse-etl",
+          "url": "https://github.com/yashsudheerdixit/medallion-lakehouse-etl"
+        }
+      ]
+    },
+    {
+      "uid": "281ddcb1",
+      "title": "Platform Software Engineer (Java & Cloud/DevOps)",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346271",
       "why_you_fit": "Automated testing, SQL DQ & Linux/K3s projects (Sentinel QE + SQL Warehouse DQ Monitor)",
+      "matched_keywords": [
+        "devops",
+        "cloud engineer",
+        "cloud"
+      ],
       "repos": [
         {
           "name": "Sentinel QE",
@@ -144,22 +233,55 @@
           "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
         }
       ]
-    }
-  ],
-  "jobs": [
+    },
     {
-      "uid": "30bac7cd",
-      "title": "Software Engineer - Spark (APAC)",
-      "company": "Supabase",
-      "location": "Remote, APAC",
-      "loc_tier": "Global Remote",
-      "is_remote": true,
+      "uid": "e934438e",
+      "title": "Systems and Solutions Engineer",
+      "company": "Intel",
+      "location": "India, Bangalore",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume D",
+      "resume_pdf": "yash_dixit_master_d_presales_gtm_solutions_resume.pdf",
+      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Systems-and-Solutions-Engineer_JR0289787",
+      "why_you_fit": "AI/RAG demos + Capgemini Buildathon leadership (SignalScout + HybridRAG Bench)",
+      "matched_keywords": [
+        "solutions engineer",
+        "solution engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "5e0f64e8",
+      "title": "Software Engineer, Security/Privacy",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
       "posted": "8 hours ago",
-      "age_hours": 8.9500788475,
+      "age_hours": 8.596710319166666,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
       "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
       "matched_keywords": [
         "software engineer"
@@ -178,14 +300,49 @@
       ]
     },
     {
+      "uid": "2ff1d63c",
+      "title": "Data Platform Capability Engineer",
+      "company": "Intel",
+      "location": "India, Bangalore",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume C",
+      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
+      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Data-Platform-Capability-Engineer_JR0289992",
+      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (SQL Warehouse DQ Monitor + Medallion Lakehouse ETL)",
+      "matched_keywords": [
+        "data engineer",
+        "data platform"
+      ],
+      "repos": [
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        },
+        {
+          "name": "Medallion Lakehouse ETL",
+          "slug": "medallion-lakehouse-etl",
+          "url": "https://github.com/yashsudheerdixit/medallion-lakehouse-etl"
+        }
+      ]
+    },
+    {
       "uid": "f08a2756",
       "title": "Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions",
       "company": "Amazon",
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume D",
       "resume_pdf": "yash_dixit_master_d_presales_gtm_solutions_resume.pdf",
@@ -215,8 +372,10 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
@@ -240,14 +399,113 @@
       ]
     },
     {
+      "uid": "4211cc88",
+      "title": "Software Engineer, Platform",
+      "company": "Oracle",
+      "location": "India",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352964",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer",
+        "platform engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "86c87610",
+      "title": "Evergreen - AI Engineer, AI FDE",
+      "company": "Databricks",
+      "location": "Mumbai, India",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "14 hours ago",
+      "age_hours": 14.999852465,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "30bac7cd",
+      "title": "Software Engineer - Spark (APAC)",
+      "company": "Supabase",
+      "location": "Remote, APAC",
+      "loc_tier": "Global Remote",
+      "is_remote": true,
+      "posted": "yesterday",
+      "age_hours": 33.58260463888889,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
       "uid": "b582d245",
       "title": "BI Financial Analyst, AFFS Accounting Onboarding",
       "company": "Amazon",
       "location": "Pune, Maharashtra, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume C",
       "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
@@ -276,8 +534,10 @@
       "location": "Bangalore, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 32.93007679,
+      "posted": "2 days ago",
+      "age_hours": 57.56132606277777,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
@@ -307,8 +567,10 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -337,8 +599,10 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -368,8 +632,10 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume C",
       "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
@@ -398,8 +664,10 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "3 days ago",
-      "age_hours": 72.0,
+      "posted": "4 days ago",
+      "age_hours": 96.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
@@ -428,8 +696,10 @@
       "location": "BENGALURU, KARNATAKA, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 120.0,
+      "posted": "6 days ago",
+      "age_hours": 144.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -454,14 +724,48 @@
       ]
     },
     {
+      "uid": "38b1ed82",
+      "title": "AI Model Optimization Engineer",
+      "company": "Intel",
+      "location": "India, Bangalore",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
       "uid": "07312934",
       "title": "Data Engineer I, ISS Central Science and Analytics",
       "company": "Amazon",
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
       "resume_tag": "Resume C",
       "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
