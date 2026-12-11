@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:18:51.480802+00:00",
+  "updated_at": "2026-12-11T21:51:45.092716+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,14 +14,14 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 17,
-    "fresh_48h": 10,
-    "fresh_72h": 14,
+    "total": 16,
+    "fresh_48h": 9,
+    "fresh_72h": 13,
     "remote": 1,
     "by_lane": {
       "A": 7,
       "B": 4,
-      "C": 5,
+      "C": 4,
       "D": 1
     }
   },
@@ -33,7 +33,7 @@
       "location": "Remote, APAC",
       "is_remote": true,
       "posted": "yesterday",
-      "age_hours": 33.61531284888889,
+      "age_hours": 35.1635346025,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -144,8 +144,8 @@
       "company": "Google",
       "location": "Hyderabad, Telangana, India",
       "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.632962598055556,
+      "posted": "10 hours ago",
+      "age_hours": 10.181299299722221,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -241,8 +241,8 @@
       "location": "Hyderabad, Telangana, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.632962598055556,
+      "posted": "10 hours ago",
+      "age_hours": 10.181299299722221,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -372,8 +372,8 @@
       "location": "Mumbai, India",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "15 hours ago",
-      "age_hours": 15.036542109444444,
+      "posted": "16 hours ago",
+      "age_hours": 16.58487020722222,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -398,38 +398,6 @@
       ]
     },
     {
-      "uid": "5f3f14b6",
-      "title": "Relational Foundation Model Engineer, Modern Data Stack",
-      "company": "NVIDIA",
-      "location": "3 Locations",
-      "loc_tier": "Other",
-      "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume C",
-      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Relational-Foundation-Model-Engineer--Modern-Data-Stack_JR2020224",
-      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (SQL Warehouse DQ Monitor + ChurnGuard ML)",
-      "matched_keywords": [
-        "data engineer"
-      ],
-      "repos": [
-        {
-          "name": "SQL Warehouse DQ Monitor",
-          "slug": "sql-warehouse-dq-monitor",
-          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
-        },
-        {
-          "name": "ChurnGuard ML",
-          "slug": "ml-churn-serving-api",
-          "url": "https://github.com/yashsudheerdixit/ml-churn-serving-api"
-        }
-      ]
-    },
-    {
       "uid": "30bac7cd",
       "title": "Software Engineer - Spark (APAC)",
       "company": "Supabase",
@@ -437,7 +405,7 @@
       "loc_tier": "Global Remote",
       "is_remote": true,
       "posted": "yesterday",
-      "age_hours": 33.61531284888889,
+      "age_hours": 35.1635346025,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -501,7 +469,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "2 days ago",
-      "age_hours": 57.597243765277774,
+      "age_hours": 59.145556905,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_72h",
       "band": "Stretch",
