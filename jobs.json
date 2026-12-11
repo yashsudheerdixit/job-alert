@@ -658,6 +658,38 @@
       ]
     },
     {
+      "uid": "5d71df8d",
+      "title": "Data platform Engineer- Java, Scala ,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs",
+      "company": "Visa",
+      "location": "IN - Bengaluru, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "band": "Stretch",
+      "resume_tag": "Resume C",
+      "resume_pdf": "yash_dixit_master_c_data_ml_resume.pdf",
+      "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W",
+      "why_you_fit": "PySpark/SQL pipelines, DQ & ML serving (Medallion Lakehouse ETL + SQL Warehouse DQ Monitor)",
+      "matched_keywords": [
+        "data engineer",
+        "data engineering",
+        "data platform"
+      ],
+      "repos": [
+        {
+          "name": "Medallion Lakehouse ETL",
+          "slug": "medallion-lakehouse-etl",
+          "url": "https://github.com/yashsudheerdixit/medallion-lakehouse-etl"
+        },
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        }
+      ]
+    },
+    {
       "uid": "3a877101",
       "title": "Test Engineer",
       "company": "Texas Instruments",
