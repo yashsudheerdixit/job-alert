@@ -99,6 +99,10 @@
     {"name": "HackerRank", "url": "https://job-boards.greenhouse.io/hackerrank"},
     {"name": "Quince", "url": "https://job-boards.greenhouse.io/quince"},
     {"name": "CommerceIQ", "url": "https://job-boards.greenhouse.io/commerceiq"},
+    {"name": "Fastly", "url": "https://job-boards.greenhouse.io/fastly"},
+    {"name": "Tailscale", "url": "https://job-boards.greenhouse.io/tailscale"},
+    {"name": "Verkada", "url": "https://job-boards.greenhouse.io/verkada"},
+    {"name": "Pure Storage", "url": "https://job-boards.greenhouse.io/purestorage"},
     {"name": "Observe.AI", "aliases": ["ObserveAI"], "url": "https://job-boards.greenhouse.io/observeai"},
 
     {"name": "CRED", "url": "https://jobs.lever.co/cred"},
@@ -126,8 +130,10 @@
     {"name": "Tekion", "url": "https://jobs.ashbyhq.com/tekion"},
     {"name": "SpotDraft", "url": "https://jobs.ashbyhq.com/spotdraft"},
     {"name": "Composio", "url": "https://jobs.ashbyhq.com/composio"},
+    {"name": "NetBox Labs", "url": "https://jobs.ashbyhq.com/netboxlabs"},
     {"name": "ThoughtWorks", "url": "https://jobs.ashbyhq.com/thoughtworks"},
 
+    {"name": "Arista Networks", "aliases": ["Arista"], "url": "https://jobs.smartrecruiters.com/AristaNetworks"},
     {"name": "Swiggy", "aliases": ["Instamart"], "url": "https://jobs.smartrecruiters.com/swiggy"},
     {"name": "PhonePe", "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED"},
     {"name": "Freshworks", "url": "https://jobs.smartrecruiters.com/freshworks"},
@@ -178,6 +184,18 @@
     {"name": "TCS", "aliases": ["Tata Consultancy Services"], "careers": "https://ibegin.tcs.com/iBegin/"},
     {"name": "Wipro", "careers": "https://careers.wipro.com"},
     {"name": "HCLTech", "aliases": ["HCL", "HCL Technologies"], "careers": "https://www.hcltech.com/careers"},
-    {"name": "Cognizant", "careers": "https://careers.cognizant.com"}
+    {"name": "Cognizant", "careers": "https://careers.cognizant.com"},
+    {"name": "Juniper Networks", "aliases": ["Juniper", "HPE Juniper Networking"], "careers": "https://jobs.juniper.net"},
+    {"name": "Keysight Technologies", "aliases": ["Keysight"], "careers": "https://jobs.keysight.com"},
+    {"name": "Fortinet", "careers": "https://jobs.fortinet.com"},
+    {"name": "Nokia", "careers": "https://www.nokia.com/about-us/careers/"},
+    {"name": "Ericsson", "careers": "https://jobs.ericsson.com"},
+    {"name": "Tejas Networks", "careers": "https://www.tejasnetworks.com/careers/"},
+    {"name": "Extreme Networks", "careers": "https://careers.extremenetworks.com"},
+    {"name": "Mavenir", "careers": "https://www.mavenir.com/careers/"},
+    {"name": "DigitalOcean", "careers": "https://www.digitalocean.com/careers"},
+    {"name": "Cohesity", "careers": "https://www.cohesity.com/company/careers/"},
+    {"name": "Xoriant", "careers": "https://www.xoriant.com/careers"},
+    {"name": "Cyient", "careers": "https://www.cyient.com/careers"}
   ]
 }

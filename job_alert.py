@@ -162,6 +162,41 @@ REPOS = {
         "tags": ["ml", "machine learning", "mlops", "ml engineer", "data scientist",
                  "fastapi", "python", "model", "inference"],
     },
+    "cpp_lpm": {
+        "name": "C++20 LPM Engine",
+        "slug": "cpp-packet-lpm-engine",
+        "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine",
+        "tags": ["c++", "c/c++", "cpp", "networking", "lpm", "routing", "pcap",
+                 "packet", "systems", "gdb", "asan", "ubsan", "data plane"],
+    },
+    "l3_routing": {
+        "name": "L3 Routing Telemetry Lab",
+        "slug": "l3-routing-telemetry-lab",
+        "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab",
+        "tags": ["bgp", "ospf", "routing", "switching", "frrouting", "containerlab",
+                 "networking", "telecom", "network engineer", "noc", "telemetry"],
+    },
+    "k3s_lab": {
+        "name": "K3s Telemetry Lab",
+        "slug": "k3s-linux-telemetry-lab",
+        "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab",
+        "tags": ["kubernetes", "k3s", "k8s", "networkpolicy", "prometheus", "grafana",
+                 "sre", "devops", "cloud", "linux", "infrastructure", "dco"],
+    },
+    "tcp_diag": {
+        "name": "Linux TCP Fault Lab",
+        "slug": "linux-tcp-fault-diagnostics",
+        "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics",
+        "tags": ["linux", "tcp/ip", "netns", "tc", "iperf3", "networking", "mtu",
+                 "dco", "data center", "systems engineer", "cloud support", "noc"],
+    },
+    "netconf_drift": {
+        "name": "FRR Config Drift Agent",
+        "slug": "netconf-config-drift-agent",
+        "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent",
+        "tags": ["network automation", "netconf", "frrouting", "yaml", "bgp", "ospf",
+                 "config drift", "infrastructure", "sre", "devops"],
+    },
 }
 
 LANES = {
@@ -194,13 +229,10 @@ LANES = {
         "primary_keywords": [
             "qa", "quality engineer", "quality assurance", "sdet",
             "test automation", "test engineer", "it apprentice", "nats",
-            "graduate engineer trainee", "devops", "sre", "site reliability",
-            "cloud engineer", "systems engineer", "network engineer",
-            "automation engineer", "soc analyst",
+            "graduate engineer trainee", "automation engineer",
         ],
         "stack_keywords": [
-            "playwright", "systems", "linux", "cloud", "data center",
-            "soc", "networking",
+            "playwright", "systems", "testing",
         ],
         "repo_keys": ["sentinel_qe", "sql_dq"],
     },
@@ -238,8 +270,30 @@ LANES = {
         "stack_keywords": [],
         "repo_keys": ["signalscout", "hybridrag"],
     },
+    "E": {
+        "code": "E",
+        "tag": "Resume E",
+        "pill_label": "Resume E (Net/Sys/Infra)",
+        "full_label": "Resume E: Systems / Networking / Infra",
+        "pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+        "linkedin_role": "network engineer",
+        "primary_keywords": [
+            "network engineer", "systems engineer", "linux engineer",
+            "linux administrator", "infrastructure engineer", "sre",
+            "site reliability", "devops", "cloud engineer", "cloud support",
+            "data center", "datacenter", "dco", "noc", "c++", "c/c++",
+            "routing", "switching", "bgp", "ospf", "kubernetes", "k8s",
+            "telecom", "network automation", "soc analyst", "networking",
+            "virtualization",
+        ],
+        "stack_keywords": [
+            "linux", "tcp/ip", "docker", "prometheus", "grafana",
+            "gdb", "vlan", "dns", "firewall", "frrouting",
+        ],
+        "repo_keys": ["cpp_lpm", "l3_routing", "k3s_lab", "tcp_diag", "netconf_drift"],
+    },
 }
-LANE_ORDER = ["A", "B", "C", "D"]
+LANE_ORDER = ["A", "B", "C", "D", "E"]
 for _lc, _ld in LANES.items():
     _ld["keywords"] = list(dict.fromkeys(_ld["primary_keywords"] + _ld["stack_keywords"]))
 
@@ -1201,7 +1255,7 @@ STRETCH_COMPANIES = {
     "visa", "mastercard", "jpmorganchase", "morganstanley", "goldmansachs",
     "towerresearchcapital", "perplexity", "cohere", "supabase", "vercel",
     "linear", "langchain", "grafanalabs", "gitlab", "cloudflare", "datadog",
-    "mongodb", "elastic", "atlan", "replit", "canonical", "confluent",
+    "mongodb", "elastic", "atlan", "replit", "canonical", "confluent", "tailscale",
 }
 
 REALISTIC_COMPANIES = {
@@ -1221,7 +1275,10 @@ REALISTIC_COMPANIES = {
     "twilio", "okta", "pinterest", "reddit", "robinhood", "glean", "arcesium",
     "transunion", "equifax", "comcast", "dell", "autodesk", "analogdevices",
     "nxp", "kla", "statestreet", "wellsfargo", "americanexpress", "paloaltonetworks",
-    "grab", "fimoney",
+    "grab", "fimoney", "fastly", "purestorage", "verkada", "netboxlabs",
+    "aristanetworks", "junipernetworks", "fortinet", "keysighttechnologies",
+    "nokia", "ericsson", "extremnetworks", "extremenetworks", "digitalocean",
+    "cohesity", "mavenir", "tejasnetworks",
 }
 
 
@@ -1246,9 +1303,11 @@ def why_you_fit(job):
     if lane == "A":
         return f"6-mo SS Infotech Full-Stack internship + {repo_names}"
     if lane == "B":
-        return f"Automated testing, SQL DQ & Linux/K3s projects ({repo_names})"
+        return f"Automated testing, SQL DQ & CI verification ({repo_names})"
     if lane == "C":
         return f"PySpark/SQL pipelines, DQ & ML serving ({repo_names})"
+    if lane == "E":
+        return f"C++20 LPM, BGP/OSPF, Linux netns & K3s labs ({repo_names})"
     return f"AI/RAG demos + Capgemini Buildathon leadership ({repo_names})"
 
 
@@ -2132,6 +2191,7 @@ h2 small{font-weight:400;color:var(--muted);font-size:12.5px}
 .lane-B{background:#fef3c7;color:#92400e;border-color:#fde68a}
 .lane-C{background:#ede9fe;color:#5b21b6;border-color:#ddd6fe}
 .lane-D{background:#d1fae5;color:#065f46;border-color:#a7f3d0}
+.lane-E{background:#ccfbf1;color:#115e59;border-color:#99f6e4}
 .lane-badge code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:500;
                  background:rgba(255,255,255,.72);color:#111827;padding:1px 5px;border-radius:4px}
 .repos{font-size:12.5px;color:var(--muted);margin-top:5px}
@@ -2567,6 +2627,7 @@ def write_results_html(path, heading, subtitle, blocks, profile):
         f"<button type='button' class='pill' data-lane='B'>Resume B (QA/IT) <span class='cnt'>({lane_counts['B']})</span></button>"
         f"<button type='button' class='pill' data-lane='C'>Resume C (Data/ML) <span class='cnt'>({lane_counts['C']})</span></button>"
         f"<button type='button' class='pill' data-lane='D'>Resume D (Presales/GTM) <span class='cnt'>({lane_counts['D']})</span></button>"
+        f"<button type='button' class='pill' data-lane='E'>Resume E (Net/Sys/Infra) <span class='cnt'>({lane_counts['E']})</span></button>"
         f"<button type='button' class='pill remote' data-filter='remote'>Remote Only <span class='cnt'>({remote_count})</span></button>"
         f"<button type='button' class='pill fresh' data-filter='fresh'>Fresh &le;48h <span class='cnt'>({fresh_count})</span></button>"
         f"<button type='button' class='pill portals' data-filter='portals'>Direct Portals <span class='cnt'>({portals_count})</span></button>"
@@ -3071,7 +3132,7 @@ def parse_locations(s):
 
 def parse_roles(ans):
     picks = [x.strip() for x in ans.split(",") if x.strip()]
-    num_to_lane = {"1": "A", "2": "B", "3": "C", "4": "D"}
+    num_to_lane = {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E"}
     lanes = []
     for x in picks:
         xu = x.upper()
@@ -3243,7 +3304,7 @@ def cmd_setup(args, cfg):
     for i, code in enumerate(LANE_ORDER, 1):
         print(f"   {i}. [{code}] {LANES[code]['full_label']}")
     roles, label, lanes = parse_roles(
-        ask("   Pick numbers/letters (e.g. 1,2,3,4 or A,C) or custom keywords", "1,2,3,4")
+        ask("   Pick numbers/letters (e.g. 1,2,3,4,5 or A,E) or custom keywords", "1,2,3,4,5")
     )
     print("\n2) How much work experience do you have?")
     for i, key in enumerate(LEVEL_ORDER, 1):
@@ -3451,11 +3512,11 @@ def main():
             sys.stdout.reconfigure(encoding="utf-8", errors="replace")
         except (AttributeError, ValueError):
             pass
-    parser = argparse.ArgumentParser(description="See jobs posted today, auto-routed by Resume Lane A/B/C/D.")
+    parser = argparse.ArgumentParser(description="See jobs posted today, auto-routed by Resume Lane A/B/C/D/E.")
     sub = parser.add_subparsers(dest="cmd")
     s = sub.add_parser("search", help="one-off search, e.g. search Akamai --exp fresher")
     s.add_argument("company", nargs="+")
-    s.add_argument("--role", help="lanes (1,2,3,4 or A,B,C,D) or custom keywords, comma separated")
+    s.add_argument("--role", help="lanes (1,2,3,4,5 or A,B,C,D,E) or custom keywords, comma separated")
     s.add_argument("--exp", help="intern, fresher, 1-3, 3-6, 6+ or any")
     s.add_argument("--loc", help="cities, comma separated (default 'india, remote'; 'anywhere' = no filter)")
     for p in (s, sub.add_parser("today", help="jobs posted recently at the companies you watch")):
@@ -3470,7 +3531,7 @@ def main():
     pub.add_argument("--site", help="Netlify site ID (saved to config.json)")
     pub.add_argument("--build-only", action="store_true", help="build dist/ without deploying")
     st = sub.add_parser("setup", help="answer the setup questions, or give the answers as options")
-    st.add_argument("--role", help="lanes (e.g. 1,2,3,4 or A,B) or your own keywords, comma separated")
+    st.add_argument("--role", help="lanes (e.g. 1,2,3,4,5 or A,E) or your own keywords, comma separated")
     st.add_argument("--exp", help="intern, fresher, 1-3, 3-6, 6+ or any")
     st.add_argument("--loc", help="cities, comma separated (default 'india, remote'; 'anywhere' = no filter)")
     st.add_argument("--college", help="for LinkedIn alumni searches")
