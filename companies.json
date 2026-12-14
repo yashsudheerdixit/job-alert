@@ -47,6 +47,7 @@
     {"name": "S&P Global", "aliases": ["S and P Global", "SPGI"], "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"},
     {"name": "TransUnion", "url": "https://transunion.wd5.myworkdayjobs.com/TransUnion"},
     {"name": "Equifax", "careers": "https://careers.equifax.com"},
+    {"name": "Equinix", "url": "https://equinix.wd1.myworkdayjobs.com/External"},
     {"name": "Comcast", "careers": "https://jobs.comcast.com"},
     {"name": "Accenture", "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"},
     {"name": "Thomson Reuters", "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"},
@@ -60,6 +61,7 @@
     {"name": "Uniphore", "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore"},
     {"name": "Iron Mountain", "aliases": ["Web Werks", "Iron Mountain Data Centers"], "url": "https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs"},
     {"name": "CapitaLand", "aliases": ["CapitaLand Data Centre", "CapitaLand Investment"], "url": "https://capitaland.wd3.myworkdayjobs.com/CapitaLandGroup"},
+    {"name": "NTT Global Data Centers", "aliases": ["NTT GDC", "Netmagic", "NTT Global Data Centers India"], "url": "https://nttglobaldatacenters.wd501.myworkdayjobs.com/en-US/External"},
 
     {"name": "Stripe", "url": "https://job-boards.greenhouse.io/stripe"},
     {"name": "Databricks", "url": "https://job-boards.greenhouse.io/databricks"},
