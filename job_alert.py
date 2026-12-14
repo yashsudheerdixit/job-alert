@@ -335,12 +335,13 @@ LEVELS = {
 LEVEL_ORDER = ["intern", "fresher", "1-3", "3-6", "6+", "any"]
 
 IRRELEVANT_TITLE_PHRASES = [
-    # L1 voice / BPO / call center support
+    # L1 voice / BPO / call center / physical security support
     "voice process", "non voice", "non-voice", "bpo", "call center", "call centre",
     "telecaller", "tele-caller", "customer care", "customer service representative",
     "l1", "l1 support", "tier 1 support", "tier-1 support", "helpdesk", "help desk",
     "chat support", "inbound voice", "outbound voice", "process associate",
     "back office", "telephony support", "voice",
+    "loss prevention", "warehouse associate", "security guard", "facility security",
     # Non-technical sales / cold-calling
     "cold calling", "cold-calling", "telesales", "tele sales", "inside sales",
     "field sales", "direct sales", "b2b sales", "b2c sales", "sales executive",

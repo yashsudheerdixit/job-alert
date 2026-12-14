@@ -2,8 +2,8 @@ name: Update Job Alert Dashboard
 
 on:
   schedule:
-    # 10:30 AM IST and 6:30 PM IST daily (30 min before 11:00 AM / 7:00 PM Gemini runs)
-    - cron: '0 5,13 * * *'
+    # Off-peak UTC minutes (9:53 AM and 5:53 PM IST daily) to avoid :00 GitHub Actions cron drops before 11 AM / 7 PM Gemini runs
+    - cron: '23 4,12 * * *'
   workflow_dispatch:
 
 permissions:
