@@ -59,6 +59,7 @@
     {"name": "BrowserStack", "url": "https://browserstack.wd3.myworkdayjobs.com/External"},
     {"name": "Uniphore", "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore"},
     {"name": "Iron Mountain", "aliases": ["Web Werks", "Iron Mountain Data Centers"], "url": "https://ironmountain.wd5.myworkdayjobs.com/en-US/iron-mountain-jobs"},
+    {"name": "CapitaLand", "aliases": ["CapitaLand Data Centre", "CapitaLand Investment"], "url": "https://capitaland.wd3.myworkdayjobs.com/CapitaLandGroup"},
 
     {"name": "Stripe", "url": "https://job-boards.greenhouse.io/stripe"},
     {"name": "Databricks", "url": "https://job-boards.greenhouse.io/databricks"},
@@ -105,6 +106,7 @@
     {"name": "Verkada", "url": "https://job-boards.greenhouse.io/verkada"},
     {"name": "Pure Storage", "url": "https://job-boards.greenhouse.io/purestorage"},
     {"name": "Observe.AI", "aliases": ["ObserveAI"], "url": "https://job-boards.greenhouse.io/observeai"},
+    {"name": "AirTrunk", "url": "https://job-boards.greenhouse.io/airtrunk"},
 
     {"name": "CRED", "url": "https://jobs.lever.co/cred"},
     {"name": "Meesho", "url": "https://jobs.lever.co/meesho"},
