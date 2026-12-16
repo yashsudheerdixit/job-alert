@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:00:18.963261+00:00",
+  "updated_at": "2026-12-16T21:15:02.786741+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,44 +14,72 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 16,
-    "fresh_48h": 7,
-    "fresh_72h": 8,
+    "total": 15,
+    "fresh_48h": 8,
+    "fresh_72h": 9,
     "remote": 1,
     "by_lane": {
-      "A": 9,
-      "B": 6,
+      "A": 10,
+      "B": 3,
       "C": 0,
       "D": 0,
-      "E": 1
+      "E": 2
     }
   },
   "top5_apply_first": [
     {
-      "uid": "d9b2864b",
-      "title": "Cloud Web Application Engineer",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India | Gurugram, Haryana, India | Hyderabad, Telangana, India",
+      "uid": "61f9a2fd",
+      "title": "Cloud DevOps Engineer",
+      "company": "Snowflake",
+      "location": "IN-Pune, India",
       "is_remote": false,
-      "posted": "19 hours ago",
-      "age_hours": 19.381232552777778,
+      "posted": "11 hours ago",
+      "age_hours": 11.774448796944444,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
       "repos": [
         {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
         },
+        {
+          "name": "FRR Config Drift Agent",
+          "slug": "netconf-config-drift-agent",
+          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
+        }
+      ]
+    },
+    {
+      "uid": "00dfa2e2",
+      "title": "Application Solution Developer 1",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "repos": [
         {
           "name": "SignalScout",
           "slug": "ai-prospect-discovery",
           "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
     },
@@ -69,6 +97,34 @@
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
       "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "d9b2864b",
+      "title": "Cloud Web Application Engineer",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "is_remote": false,
+      "posted": "13 hours ago",
+      "age_hours": 13.610418668055557,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
       "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
       "repos": [
         {
@@ -110,50 +166,28 @@
           "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
         }
       ]
-    },
+    }
+  ],
+  "jobs": [
     {
-      "uid": "307ca2cc",
-      "title": "Systems Development Engineer I, FO Support, FO Support",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
+      "uid": "00dfa2e2",
+      "title": "Application Solution Developer 1",
+      "company": "Oracle",
+      "location": "BENGALURU, KARNATAKA, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "today",
+      "age_hours": 0.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
-      "repos": [
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        },
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        }
-      ]
-    },
-    {
-      "uid": "01703473",
-      "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
+      "band": "Realistic",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
       "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "developer"
+      ],
       "repos": [
         {
           "name": "SignalScout",
@@ -166,18 +200,49 @@
           "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
-    }
-  ],
-  "jobs": [
+    },
+    {
+      "uid": "61f9a2fd",
+      "title": "Cloud DevOps Engineer",
+      "company": "Snowflake",
+      "location": "IN-Pune, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "11 hours ago",
+      "age_hours": 11.774448796944444,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
+      "matched_keywords": [
+        "devops",
+        "cloud engineer"
+      ],
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "FRR Config Drift Agent",
+          "slug": "netconf-config-drift-agent",
+          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
+        }
+      ]
+    },
     {
       "uid": "d9b2864b",
       "title": "Cloud Web Application Engineer",
       "company": "Google",
-      "location": "Bengaluru, Karnataka, India | Gurugram, Haryana, India | Hyderabad, Telangana, India",
+      "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "19 hours ago",
-      "age_hours": 19.381232552777778,
+      "posted": "13 hours ago",
+      "age_hours": 13.610418668055557,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -364,38 +429,6 @@
       ]
     },
     {
-      "uid": "b1e52bd3",
-      "title": "Testing - Associate",
-      "company": "JPMorgan Chase",
-      "location": "Mumbai, Maharashtra, India",
-      "loc_tier": "India",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume B",
-      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809232",
-      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
-      "matched_keywords": [
-        "testing"
-      ],
-      "repos": [
-        {
-          "name": "Sentinel QE",
-          "slug": "sentinel-qe-framework",
-          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
-        },
-        {
-          "name": "SQL Warehouse DQ Monitor",
-          "slug": "sql-warehouse-dq-monitor",
-          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
-        }
-      ]
-    },
-    {
       "uid": "4b07046a",
       "title": "Software Development Engineer, Time & Pay Innovation",
       "company": "Amazon",
@@ -435,8 +468,8 @@
       "location": "Remote, APAC",
       "loc_tier": "Global Remote",
       "is_remote": true,
-      "posted": "5 days ago",
-      "age_hours": 139.30659221555555,
+      "posted": "6 days ago",
+      "age_hours": 154.551627645,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -467,8 +500,8 @@
       "location": "Hyderabad, Telangana, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 114.32438876,
+      "posted": "5 days ago",
+      "age_hours": 129.56946016749998,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -500,7 +533,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "5 days ago",
-      "age_hours": 120.72673088472222,
+      "age_hours": 135.9717442775,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -521,72 +554,6 @@
           "name": "HybridRAG Bench",
           "slug": "rag-eval-bench",
           "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "080436c5",
-      "title": "Quality Assurance Engineer I, Alexa Subscriptions and Monetization",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume B",
-      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization",
-      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
-      "matched_keywords": [
-        "quality engineer",
-        "quality assurance"
-      ],
-      "repos": [
-        {
-          "name": "Sentinel QE",
-          "slug": "sentinel-qe-framework",
-          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
-        },
-        {
-          "name": "SQL Warehouse DQ Monitor",
-          "slug": "sql-warehouse-dq-monitor",
-          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
-        }
-      ]
-    },
-    {
-      "uid": "866a5b3c",
-      "title": "Quality Assurance Engineer",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 163.28860998444443,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume B",
-      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
-      "matched_keywords": [
-        "quality engineer",
-        "quality assurance"
-      ],
-      "repos": [
-        {
-          "name": "Sentinel QE",
-          "slug": "sentinel-qe-framework",
-          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
-        },
-        {
-          "name": "SQL Warehouse DQ Monitor",
-          "slug": "sql-warehouse-dq-monitor",
-          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
         }
       ]
     },
@@ -631,7 +598,7 @@
       "loc_tier": "India",
       "is_remote": false,
       "posted": "5 days ago",
-      "age_hours": 120.72784224194444,
+      "age_hours": 135.9728555738889,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
