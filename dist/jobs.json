@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:11:38.358273+00:00",
+  "updated_at": "2026-12-16T06:00:18.963261+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -15,8 +15,8 @@
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
     "total": 16,
-    "fresh_48h": 6,
-    "fresh_72h": 6,
+    "fresh_48h": 7,
+    "fresh_72h": 8,
     "remote": 1,
     "by_lane": {
       "A": 9,
@@ -28,13 +28,69 @@
   },
   "top5_apply_first": [
     {
+      "uid": "d9b2864b",
+      "title": "Cloud Web Application Engineer",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India | Gurugram, Haryana, India | Hyderabad, Telangana, India",
+      "is_remote": false,
+      "posted": "19 hours ago",
+      "age_hours": 19.381232552777778,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "28aa424b",
+      "title": "Software Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
       "uid": "6919bf78",
       "title": "Quality Assurance Engineer I, Alexa Connectivity Devices",
       "company": "Amazon",
       "location": "Bengaluru, Karnataka, IND",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -61,8 +117,8 @@
       "company": "Amazon",
       "location": "Hyderabad, Telangana, IND",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -89,8 +145,8 @@
       "company": "Amazon",
       "location": "Hyderabad, Telangana, IND",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -110,65 +166,73 @@
           "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
-    },
+    }
+  ],
+  "jobs": [
     {
-      "uid": "b1e52bd3",
-      "title": "Testing - Associate",
-      "company": "JPMorgan Chase",
-      "location": "Mumbai, Maharashtra, India",
+      "uid": "d9b2864b",
+      "title": "Cloud Web Application Engineer",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India | Gurugram, Haryana, India | Hyderabad, Telangana, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume B",
-      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809232",
-      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
-      "repos": [
-        {
-          "name": "Sentinel QE",
-          "slug": "sentinel-qe-framework",
-          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
-        },
-        {
-          "name": "SQL Warehouse DQ Monitor",
-          "slug": "sql-warehouse-dq-monitor",
-          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
-        }
-      ]
-    },
-    {
-      "uid": "4b07046a",
-      "title": "Software Development Engineer, Time & Pay Innovation",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "19 hours ago",
+      "age_hours": 19.381232552777778,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "web engineer"
+      ],
       "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
         {
           "name": "SignalScout",
           "slug": "ai-prospect-discovery",
           "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
-    }
-  ],
-  "jobs": [
+    },
+    {
+      "uid": "28aa424b",
+      "title": "Software Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
     {
       "uid": "6919bf78",
       "title": "Quality Assurance Engineer I, Alexa Connectivity Devices",
@@ -176,8 +240,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -209,8 +273,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -242,8 +306,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -274,8 +338,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -306,8 +370,8 @@
       "location": "Mumbai, Maharashtra, India",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -338,10 +402,10 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
       "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -371,8 +435,8 @@
       "location": "Remote, APAC",
       "loc_tier": "Global Remote",
       "is_remote": true,
-      "posted": "4 days ago",
-      "age_hours": 119.4896387036111,
+      "posted": "5 days ago",
+      "age_hours": 139.30659221555555,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -403,8 +467,8 @@
       "location": "Hyderabad, Telangana, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "3 days ago",
-      "age_hours": 94.50720374722223,
+      "posted": "4 days ago",
+      "age_hours": 114.32438876,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -435,8 +499,8 @@
       "location": "Bengaluru, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 100.90959949416666,
+      "posted": "5 days ago",
+      "age_hours": 120.72673088472222,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -467,8 +531,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 120.0,
+      "posted": "6 days ago",
+      "age_hours": 144.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -500,8 +564,8 @@
       "location": "Bangalore, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 143.47154155138887,
+      "posted": "6 days ago",
+      "age_hours": 163.28860998444443,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -527,79 +591,14 @@
       ]
     },
     {
-      "uid": "703930ed",
-      "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "software engineer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "09c2d144",
-      "title": "Software Development Engineer, Device OS",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "software engineer",
-        "software development engineer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
       "uid": "4211cc88",
       "title": "Software Engineer, Platform",
       "company": "Oracle",
       "location": "India",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -631,8 +630,8 @@
       "location": "Mumbai, India",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 100.91071080722222,
+      "posted": "5 days ago",
+      "age_hours": 120.72784224194444,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -663,8 +662,8 @@
       "location": "Chennai, Tamil Nadu, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 120.0,
+      "posted": "6 days ago",
+      "age_hours": 144.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
