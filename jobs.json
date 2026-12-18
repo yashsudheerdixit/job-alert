@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:39:25.916907+00:00",
+  "updated_at": "2026-12-18T17:45:51.323938+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,12 +14,12 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 12,
+    "total": 11,
     "fresh_48h": 5,
     "fresh_72h": 6,
     "remote": 0,
     "by_lane": {
-      "A": 6,
+      "A": 5,
       "B": 2,
       "C": 0,
       "D": 0,
@@ -33,8 +33,8 @@
       "company": "Google",
       "location": "Bengaluru, Karnataka, India",
       "is_remote": false,
-      "posted": "1 hour ago",
-      "age_hours": 1.5482174308333334,
+      "posted": "8 hours ago",
+      "age_hours": 8.655297599444445,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -61,8 +61,8 @@
       "company": "PhonePe",
       "location": "Bengaluru, Karnataka, India",
       "is_remote": false,
-      "posted": "1 hour ago",
-      "age_hours": 1.6217889680555555,
+      "posted": "8 hours ago",
+      "age_hours": 8.728803714444444,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -90,7 +90,7 @@
       "location": "Bangalore, India",
       "is_remote": false,
       "posted": "yesterday",
-      "age_hours": 30.297986710277776,
+      "age_hours": 37.40510081833334,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -176,8 +176,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "1 hour ago",
-      "age_hours": 1.5482174308333334,
+      "posted": "8 hours ago",
+      "age_hours": 8.655297599444445,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -208,8 +208,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "1 hour ago",
-      "age_hours": 1.6217889680555555,
+      "posted": "8 hours ago",
+      "age_hours": 8.728803714444444,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -274,7 +274,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "yesterday",
-      "age_hours": 30.297986710277776,
+      "age_hours": 37.40510081833334,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -522,38 +522,6 @@
           "name": "HybridRAG Bench",
           "slug": "rag-eval-bench",
           "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "5e0f64e8",
-      "title": "Software Engineer, Security/Privacy",
-      "company": "Google",
-      "location": "Hyderabad, Telangana, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 166.97586548416666,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "matched_keywords": [
-        "software engineer"
-      ],
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
         }
       ]
     }
