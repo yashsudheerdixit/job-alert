@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:45:51.323938+00:00",
+  "updated_at": "2026-12-19T10:12:40.502554+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,111 +14,27 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 11,
-    "fresh_48h": 5,
-    "fresh_72h": 6,
+    "total": 27,
+    "fresh_48h": 10,
+    "fresh_72h": 16,
     "remote": 0,
     "by_lane": {
-      "A": 5,
+      "A": 15,
       "B": 2,
       "C": 0,
       "D": 0,
-      "E": 4
+      "E": 10
     }
   },
   "top5_apply_first": [
-    {
-      "uid": "d9b2864b",
-      "title": "Cloud Web Application Engineer",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.655297599444445,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "97e673e8",
-      "title": "Site Reliability Engineer (1-4years)",
-      "company": "PhonePe",
-      "location": "Bengaluru, Karnataka, India",
-      "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.728803714444444,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008916",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
-      "repos": [
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        },
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        }
-      ]
-    },
-    {
-      "uid": "885fccd0",
-      "title": "Devops Engineer",
-      "company": "Pure Storage",
-      "location": "Bangalore, India",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 37.40510081833334,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "FRR Config Drift Agent",
-          "slug": "netconf-config-drift-agent",
-          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
-        }
-      ]
-    },
     {
       "uid": "a692b1af",
       "title": "Data Center Technician (DCO), Data Center Operations",
       "company": "Amazon",
       "location": "Mumbai, Maharashtra, IND",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -140,35 +56,248 @@
       ]
     },
     {
-      "uid": "00dfa2e2",
-      "title": "Application Solution Developer 1",
-      "company": "Oracle",
-      "location": "BENGALURU, KARNATAKA, India",
+      "uid": "b7042262",
+      "title": "Software Engineer",
+      "company": "PayPal",
+      "location": "Bangalore, Karnataka, India",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "apply_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
       "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
         {
           "name": "SignalScout",
           "slug": "ai-prospect-discovery",
           "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "d108f88f",
+      "title": "Systems Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer_1219784-1",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
         },
         {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "102c6c12",
+      "title": "Software Network Engineer - TAC Support",
+      "company": "Hewlett Packard Enterprise",
+      "location": "2 Locations",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-2",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + C++20 LPM Engine)",
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "d9b2864b",
+      "title": "Cloud Web Application Engineer",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 25.081323606944444,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
         }
       ]
     }
   ],
   "jobs": [
+    {
+      "uid": "b7042262",
+      "title": "Software Engineer",
+      "company": "PayPal",
+      "location": "Bangalore, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "d108f88f",
+      "title": "Systems Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Software-Engineer_1219784-1",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "a692b1af",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "102c6c12",
+      "title": "Software Network Engineer - TAC Support",
+      "company": "Hewlett Packard Enterprise",
+      "location": "2 Locations",
+      "loc_tier": "Other",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Network-Engineer---TAC-Support_1211898-2",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + C++20 LPM Engine)",
+      "matched_keywords": [
+        "network engineer"
+      ],
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
     {
       "uid": "d9b2864b",
       "title": "Cloud Web Application Engineer",
@@ -176,8 +305,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.655297599444445,
+      "posted": "yesterday",
+      "age_hours": 25.081323606944444,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -208,8 +337,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "8 hours ago",
-      "age_hours": 8.728803714444444,
+      "posted": "yesterday",
+      "age_hours": 25.154929146666667,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -234,35 +363,131 @@
       ]
     },
     {
-      "uid": "a692b1af",
-      "title": "Data Center Technician (DCO), Data Center Operations",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "loc_tier": "India",
+      "uid": "c8f63e18",
+      "title": "AI_Systems_Engineer_Storage",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
-      "band": "Stretch",
+      "band": "Realistic",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/AI-Systems-Engineer-Storage_1219946-3",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + Linux TCP Fault Lab)",
       "matched_keywords": [
-        "data center",
-        "dco"
+        "systems engineer"
       ],
       "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        },
         {
           "name": "Linux TCP Fault Lab",
           "slug": "linux-tcp-fault-diagnostics",
           "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "c32ad834",
+      "title": "AI_Systems_Engineer_Storage",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/AI-Systems-Engineer-Storage_1219939-2",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "systems engineer"
+      ],
+      "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
         },
         {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "6e729e84",
+      "title": "Systems software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-software-Engineer_1219785-2",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "0450d357",
+      "title": "Software Engineer, Fullstack",
+      "company": "PayPal",
+      "location": "Chennai, Tamil Nadu, India",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer",
+        "fullstack"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
         }
       ]
     },
@@ -273,10 +498,10 @@
       "location": "Bangalore, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 37.40510081833334,
+      "posted": "2 days ago",
+      "age_hours": 53.83107949694445,
       "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
+      "freshness_flag": "fresh_72h",
       "band": "Realistic",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
@@ -299,16 +524,112 @@
       ]
     },
     {
+      "uid": "a58011e3",
+      "title": "System Engineer – Virtualization",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Engineer---Virtualization_1216815-2",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
+      "matched_keywords": [
+        "virtualization"
+      ],
+      "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        },
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "b64a11cf",
+      "title": "System Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218880-2",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "ce020f41",
+      "title": "System Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_72h",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218296-3",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
       "uid": "00dfa2e2",
       "title": "Application Solution Developer 1",
       "company": "Oracle",
       "location": "BENGALURU, KARNATAKA, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
       "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
+      "freshness_flag": "fresh_72h",
       "band": "Realistic",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -331,20 +652,214 @@
       ]
     },
     {
-      "uid": "28aa424b",
-      "title": "Software Engineer",
-      "company": "Texas Instruments",
-      "location": "Bengaluru, Karnataka, India",
+      "uid": "8b1e87da",
+      "title": "Full Stack Engineer",
+      "company": "Adobe",
+      "location": "Bangalore",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "3 days ago",
       "age_hours": 72.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_72h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "ff1b5a90",
+      "title": "Network Security Engineer - Security Service Edge",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "4 days ago",
+      "age_hours": 96.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Network-Security-Engineer---Security-Service-Edge_1217587-2",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
+      "matched_keywords": [
+        "network engineer"
+      ],
+      "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        },
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "9f527f57",
+      "title": "SDET (Software Development Engineer in Test)",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "4 days ago",
+      "age_hours": 96.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Full-Stack-Developer---Digital-Experience---Automation--DEA-_1216505-2",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "software engineer",
+        "software development engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "00ee0006",
+      "title": "Business Consulting - Data Center Solutions",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "4 days ago",
+      "age_hours": 96.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Business-Consulting---Data-Center-Solutions_1218218-3",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
+      "matched_keywords": [
+        "data center"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "28aa424b",
+      "title": "Software Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "4 days ago",
+      "age_hours": 96.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
       "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "c3eb4e95",
+      "title": "Platform AI Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Platform-AI-Engineer_1212153-2",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "ai engineer",
+        "platform engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "f9491080",
+      "title": "System Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnātaka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
+      "band": "Realistic",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218335-1",
       "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
       "matched_keywords": [
         "software engineer"
@@ -369,8 +884,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -402,8 +917,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -435,8 +950,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -467,8 +982,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -499,8 +1014,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 120.0,
+      "posted": "6 days ago",
+      "age_hours": 144.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
