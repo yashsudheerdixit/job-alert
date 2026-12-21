@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:59:57.202774+00:00",
+  "updated_at": "2026-12-21T21:11:15.475601+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,16 +14,16 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 29,
-    "fresh_48h": 20,
-    "fresh_72h": 21,
+    "total": 31,
+    "fresh_48h": 22,
+    "fresh_72h": 23,
     "remote": 0,
     "by_lane": {
       "A": 4,
       "B": 3,
       "C": 0,
       "D": 0,
-      "E": 22
+      "E": 24
     }
   },
   "top5_apply_first": [
@@ -112,6 +112,34 @@
       ]
     },
     {
+      "uid": "b67fc07e",
+      "title": "DCO Tech, BOM NORTH - DCO",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634368/dco-tech-bom-north-dco",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + Linux TCP Fault Lab)",
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
       "uid": "20c03321",
       "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
       "company": "Amazon",
@@ -136,34 +164,6 @@
           "name": "C++20 LPM Engine",
           "slug": "cpp-packet-lpm-engine",
           "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        }
-      ]
-    },
-    {
-      "uid": "4c103f9b",
-      "title": "Data Center Technician (DCO), Data Center Operations",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
-      "repos": [
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        },
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
         }
       ]
     }
@@ -298,6 +298,38 @@
       ]
     },
     {
+      "uid": "b67fc07e",
+      "title": "DCO Tech, BOM NORTH - DCO",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634368/dco-tech-bom-north-dco",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
       "uid": "20c03321",
       "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
       "company": "Amazon",
@@ -326,6 +358,38 @@
           "name": "C++20 LPM Engine",
           "slug": "cpp-packet-lpm-engine",
           "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "823538f5",
+      "title": "DCO Tech, BOM NORTH - DCO",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634369/dco-tech-bom-north-dco",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
         }
       ]
     },
@@ -865,7 +929,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "3 days ago",
-      "age_hours": 74.88708242055556,
+      "age_hours": 84.0754774725,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -897,7 +961,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "3 days ago",
-      "age_hours": 74.96072130666667,
+      "age_hours": 84.14914949555556,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -929,7 +993,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "4 days ago",
-      "age_hours": 103.63694989833334,
+      "age_hours": 112.82536265833335,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
