@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:25:16.895716+00:00",
+  "updated_at": "2026-12-21T11:59:57.202774+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,34 +14,341 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 11,
-    "fresh_48h": 1,
-    "fresh_72h": 3,
+    "total": 29,
+    "fresh_48h": 20,
+    "fresh_72h": 21,
     "remote": 0,
     "by_lane": {
-      "A": 5,
-      "B": 2,
+      "A": 4,
+      "B": 3,
       "C": 0,
       "D": 0,
-      "E": 4
+      "E": 22
     }
   },
   "top5_apply_first": [
     {
-      "uid": "a692b1af",
-      "title": "Data Center Technician (DCO), Data Center Operations",
+      "uid": "afc8dbbc",
+      "title": "Quality Auditor, NOC Vigil",
       "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
+      "location": "Hyderabad, Telangana, IND",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "today",
+      "age_hours": 0.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "a4c5c3a9",
+      "title": "Test Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume B",
+      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021009",
+      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
+      "repos": [
+        {
+          "name": "Sentinel QE",
+          "slug": "sentinel-qe-framework",
+          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
+        },
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        }
+      ]
+    },
+    {
+      "uid": "9cbed685",
+      "title": "Forward Deployed Engineer",
+      "company": "Adobe",
+      "location": "Bangalore",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "20c03321",
+      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634030/data-center-logistics-specialist-data-center-logistics-specialist",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "4c103f9b",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
       "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "uid": "afc8dbbc",
+      "title": "Quality Auditor, NOC Vigil",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "noc"
+      ],
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "39a07743",
+      "title": "Quality Auditor, NOC Vigil",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634075/quality-auditor-noc-vigil",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "noc"
+      ],
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "a4c5c3a9",
+      "title": "Test Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume B",
+      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021009",
+      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
+      "matched_keywords": [
+        "test engineer"
+      ],
+      "repos": [
+        {
+          "name": "Sentinel QE",
+          "slug": "sentinel-qe-framework",
+          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
+        },
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        }
+      ]
+    },
+    {
+      "uid": "9cbed685",
+      "title": "Forward Deployed Engineer",
+      "company": "Adobe",
+      "location": "Bangalore",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "forward deployed"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "20c03321",
+      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634030/data-center-logistics-specialist-data-center-logistics-specialist",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
+      "matched_keywords": [
+        "data center"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "4c103f9b",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
       "repos": [
         {
           "name": "Linux TCP Fault Lab",
@@ -56,119 +363,467 @@
       ]
     },
     {
-      "uid": "97e673e8",
-      "title": "Site Reliability Engineer (1-4years)",
-      "company": "PhonePe",
-      "location": "Bengaluru, Karnataka, India",
+      "uid": "c634ec91",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 56.38572063777778,
+      "posted": "today",
+      "age_hours": 0.0,
       "is_fresh_72h": true,
-      "freshness_flag": "fresh_72h",
-      "band": "Realistic",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008916",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
-      "repos": [
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        },
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        }
-      ]
-    },
-    {
-      "uid": "d9b2864b",
-      "title": "Cloud Web Application Engineer",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 56.31252662388889,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_72h",
+      "freshness_flag": "fresh_48h",
       "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "885fccd0",
-      "title": "Devops Engineer",
-      "company": "Pure Storage",
-      "location": "Bangalore, India",
-      "is_remote": false,
-      "posted": "3 days ago",
-      "age_hours": 85.06226361777777,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625641/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
       "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
         {
           "name": "K3s Telemetry Lab",
           "slug": "k3s-linux-telemetry-lab",
           "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "FRR Config Drift Agent",
-          "slug": "netconf-config-drift-agent",
-          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
         }
       ]
     },
     {
-      "uid": "00dfa2e2",
-      "title": "Application Solution Developer 1",
-      "company": "Oracle",
-      "location": "BENGALURU, KARNATAKA, India",
+      "uid": "8eeaa2ad",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625640/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
       "repos": [
         {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
         },
         {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
         }
       ]
-    }
-  ],
-  "jobs": [
+    },
+    {
+      "uid": "dc412ded",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625639/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "2a3299d6",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625637/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "6520a46d",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625644/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "00a9e518",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625636/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "735d00ed",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625646/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "7b5e207c",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10626520/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "90121dc0",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625638/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "9cd3d47a",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10626518/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "ac0f278d",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10626517/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "7158d819",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625647/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "42f68c92",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625643/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "47d39031",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625645/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "matched_keywords": [
+        "data center",
+        "dco"
+      ],
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        }
+      ]
+    },
     {
       "uid": "a692b1af",
       "title": "Data Center Technician (DCO), Data Center Operations",
@@ -176,10 +831,10 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
+      "posted": "3 days ago",
+      "age_hours": 72.0,
       "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
+      "freshness_flag": "fresh_72h",
       "band": "Stretch",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
@@ -209,10 +864,10 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 56.31252662388889,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_72h",
+      "posted": "3 days ago",
+      "age_hours": 74.88708242055556,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
       "resume_tag": "Resume A",
       "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
@@ -241,10 +896,10 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 56.38572063777778,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_72h",
+      "posted": "3 days ago",
+      "age_hours": 74.96072130666667,
+      "is_fresh_72h": false,
+      "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
@@ -273,8 +928,8 @@
       "location": "Bangalore, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "3 days ago",
-      "age_hours": 85.06226361777777,
+      "posted": "4 days ago",
+      "age_hours": 103.63694989833334,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -299,46 +954,14 @@
       ]
     },
     {
-      "uid": "00dfa2e2",
-      "title": "Application Solution Developer 1",
-      "company": "Oracle",
-      "location": "BENGALURU, KARNATAKA, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "developer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
       "uid": "28aa424b",
       "title": "Software Engineer",
       "company": "Texas Instruments",
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 120.0,
+      "posted": "6 days ago",
+      "age_hours": 144.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -369,8 +992,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -402,8 +1025,8 @@
       "location": "Bengaluru, Karnataka, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -435,8 +1058,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -467,8 +1090,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -478,39 +1101,6 @@
       "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
       "matched_keywords": [
         "developer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "4b07046a",
-      "title": "Software Development Engineer, Time & Pay Innovation",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "software engineer",
-        "software development engineer"
       ],
       "repos": [
         {
