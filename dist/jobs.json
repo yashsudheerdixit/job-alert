@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:48:48.314916+00:00",
+  "updated_at": "2026-12-22T19:28:01.283638+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,12 +14,12 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 27,
-    "fresh_48h": 23,
-    "fresh_72h": 23,
+    "total": 26,
+    "fresh_48h": 22,
+    "fresh_72h": 22,
     "remote": 0,
     "by_lane": {
-      "A": 3,
+      "A": 2,
       "B": 1,
       "C": 0,
       "D": 0,
@@ -84,34 +84,6 @@
       ]
     },
     {
-      "uid": "9cbed685",
-      "title": "Forward Deployed Engineer",
-      "company": "Adobe",
-      "location": "Bangalore",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
       "uid": "f4d16829",
       "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
       "company": "Amazon",
@@ -164,6 +136,34 @@
           "name": "Linux TCP Fault Lab",
           "slug": "linux-tcp-fault-diagnostics",
           "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "4c103f9b",
+      "title": "Data Center Technician (DCO), Data Center Operations",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
+      "repos": [
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        },
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
         }
       ]
     }
@@ -262,38 +262,6 @@
           "name": "SQL Warehouse DQ Monitor",
           "slug": "sql-warehouse-dq-monitor",
           "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
-        }
-      ]
-    },
-    {
-      "uid": "9cbed685",
-      "title": "Forward Deployed Engineer",
-      "company": "Adobe",
-      "location": "Bangalore",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "forward deployed"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
     },
@@ -928,7 +896,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "4 days ago",
-      "age_hours": 98.70134593583333,
+      "age_hours": 106.35682476944444,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -960,7 +928,7 @@
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "5 days ago",
-      "age_hours": 127.45098879472222,
+      "age_hours": 135.1063833763889,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
