@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:28:01.283638+00:00",
+  "updated_at": "2026-12-23T11:39:29.195835+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,33 +14,33 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 26,
-    "fresh_48h": 22,
-    "fresh_72h": 22,
+    "total": 33,
+    "fresh_48h": 30,
+    "fresh_72h": 30,
     "remote": 0,
     "by_lane": {
-      "A": 2,
-      "B": 1,
+      "A": 4,
+      "B": 2,
       "C": 0,
       "D": 0,
-      "E": 23
+      "E": 27
     }
   },
   "top5_apply_first": [
     {
-      "uid": "afc8dbbc",
-      "title": "Quality Auditor, NOC Vigil",
+      "uid": "5f6155b9",
+      "title": "Quality Audit Representative, NOC Vigil",
       "company": "Amazon",
       "location": "Hyderabad, Telangana, IND",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "today",
+      "age_hours": 0.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634090/quality-auditor-noc-vigil",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil",
       "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
       "repos": [
         {
@@ -56,19 +56,47 @@
       ]
     },
     {
-      "uid": "a4c5c3a9",
+      "uid": "6eddc295",
+      "title": "Oracle Autonomous Database Site Reliability Engineer",
+      "company": "Oracle",
+      "location": "India | HYDERABAD, TELANGANA, India | BENGALURU, KARNATAKA, India | NOIDA, UTTAR PRADESH, India | PUNE, MAHARASHTRA, India",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352432",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
+      "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        },
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "d5e15064",
       "title": "Test Engineer",
       "company": "Texas Instruments",
       "location": "Bengaluru, Karnataka, India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "today",
+      "age_hours": 0.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
       "resume_tag": "Resume B",
       "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
-      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021009",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021052",
       "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
       "repos": [
         {
@@ -84,10 +112,69 @@
       ]
     },
     {
-      "uid": "f4d16829",
-      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+      "uid": "d7ac3dad",
+      "title": "Specialist Sales Engineer, Cloud (India)",
+      "company": "Rubrik",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "posted": "1 hour ago",
+      "age_hours": 1.3158968105555555,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + C++20 LPM Engine)",
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "0882b13b",
+      "title": "Data and AI Engineer",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
+      "is_remote": false,
+      "posted": "3 hours ago",
+      "age_hours": 3.0415087152777778,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "uid": "5f6155b9",
+      "title": "Quality Audit Representative, NOC Vigil",
       "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
+      "location": "Hyderabad, Telangana, IND",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
       "posted": "today",
       "age_hours": 0.0,
@@ -96,8 +183,235 @@
       "band": "Stretch",
       "resume_tag": "Resume E",
       "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "noc"
+      ],
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "6eddc295",
+      "title": "Oracle Autonomous Database Site Reliability Engineer",
+      "company": "Oracle",
+      "location": "India | HYDERABAD, TELANGANA, India | BENGALURU, KARNATAKA, India | NOIDA, UTTAR PRADESH, India | PUNE, MAHARASHTRA, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352432",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (C++20 LPM Engine + L3 Routing Telemetry Lab)",
+      "matched_keywords": [
+        "site reliability"
+      ],
+      "repos": [
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        },
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        }
+      ]
+    },
+    {
+      "uid": "d5e15064",
+      "title": "Test Engineer",
+      "company": "Texas Instruments",
+      "location": "Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "today",
+      "age_hours": 0.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Realistic",
+      "resume_tag": "Resume B",
+      "resume_pdf": "yash_dixit_master_b_qa_sdet_it_apprentice_resume.pdf",
+      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021052",
+      "why_you_fit": "Automated testing, SQL DQ & CI verification (Sentinel QE + SQL Warehouse DQ Monitor)",
+      "matched_keywords": [
+        "test engineer"
+      ],
+      "repos": [
+        {
+          "name": "Sentinel QE",
+          "slug": "sentinel-qe-framework",
+          "url": "https://github.com/yashsudheerdixit/sentinel-qe-framework"
+        },
+        {
+          "name": "SQL Warehouse DQ Monitor",
+          "slug": "sql-warehouse-dq-monitor",
+          "url": "https://github.com/yashsudheerdixit/sql-warehouse-dq-monitor"
+        }
+      ]
+    },
+    {
+      "uid": "d7ac3dad",
+      "title": "Specialist Sales Engineer, Cloud (India)",
+      "company": "Rubrik",
+      "location": "Bengaluru",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "1 hour ago",
+      "age_hours": 1.3158968105555555,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + C++20 LPM Engine)",
+      "matched_keywords": [
+        "cloud engineer"
+      ],
+      "repos": [
+        {
+          "name": "K3s Telemetry Lab",
+          "slug": "k3s-linux-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
+        },
+        {
+          "name": "C++20 LPM Engine",
+          "slug": "cpp-packet-lpm-engine",
+          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+        }
+      ]
+    },
+    {
+      "uid": "0882b13b",
+      "title": "Data and AI Engineer",
+      "company": "Google",
+      "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "3 hours ago",
+      "age_hours": 3.0415087152777778,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "repos": [
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        },
+        {
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
+        }
+      ]
+    },
+    {
+      "uid": "a0a3ddca",
+      "title": "Software Engineer, Knowledge Catalog Data Products",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "4 hours ago",
+      "age_hours": 4.016508740277778,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/118668749489218246-software-engineer-knowledge-catalog-data-products",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "repos": [
+        {
+          "name": "NightReel",
+          "slug": "nightreel",
+          "url": "https://github.com/yashsudheerdixit/nightreel"
+        },
+        {
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
+        }
+      ]
+    },
+    {
+      "uid": "db820dd5",
+      "title": "Quality Auditor, NOC Vigil",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil",
+      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
+      "matched_keywords": [
+        "noc"
+      ],
+      "repos": [
+        {
+          "name": "L3 Routing Telemetry Lab",
+          "slug": "l3-routing-telemetry-lab",
+          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
+        },
+        {
+          "name": "Linux TCP Fault Lab",
+          "slug": "linux-tcp-fault-diagnostics",
+          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+        }
+      ]
+    },
+    {
+      "uid": "f4d16829",
+      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+      "company": "Amazon",
+      "location": "Mumbai, Maharashtra, IND",
+      "loc_tier": "India",
+      "is_remote": false,
+      "posted": "yesterday",
+      "age_hours": 24.0,
+      "is_fresh_72h": true,
+      "freshness_flag": "fresh_48h",
+      "band": "Stretch",
+      "resume_tag": "Resume E",
+      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
       "apply_url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist",
       "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
+      "matched_keywords": [
+        "data center"
+      ],
       "repos": [
         {
           "name": "Linux TCP Fault Lab",
@@ -112,72 +426,14 @@
       ]
     },
     {
-      "uid": "b67fc07e",
-      "title": "DCO Tech, BOM NORTH - DCO",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634368/dco-tech-bom-north-dco",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + Linux TCP Fault Lab)",
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        }
-      ]
-    },
-    {
-      "uid": "4c103f9b",
-      "title": "Data Center Technician (DCO), Data Center Operations",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10625642/data-center-technician-dco-data-center-operations",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + K3s Telemetry Lab)",
-      "repos": [
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        },
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        }
-      ]
-    }
-  ],
-  "jobs": [
-    {
       "uid": "afc8dbbc",
       "title": "Quality Auditor, NOC Vigil",
       "company": "Amazon",
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -208,8 +464,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -240,8 +496,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -266,34 +522,34 @@
       ]
     },
     {
-      "uid": "f4d16829",
-      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "loc_tier": "India",
+      "uid": "9cbed685",
+      "title": "Forward Deployed Engineer",
+      "company": "Adobe",
+      "location": "Bangalore",
+      "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
+      "resume_tag": "Resume A",
+      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
+      "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
+      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
       "matched_keywords": [
-        "data center"
+        "forward deployed"
       ],
       "repos": [
         {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
+          "name": "SignalScout",
+          "slug": "ai-prospect-discovery",
+          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
         },
         {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
+          "name": "HybridRAG Bench",
+          "slug": "rag-eval-bench",
+          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
         }
       ]
     },
@@ -304,8 +560,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -336,8 +592,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -368,8 +624,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -400,8 +656,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -433,8 +689,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -466,8 +722,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -499,8 +755,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -532,8 +788,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -565,8 +821,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -598,8 +854,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -631,8 +887,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -664,8 +920,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -697,8 +953,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -730,8 +986,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -763,8 +1019,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -796,8 +1052,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -829,8 +1085,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -862,8 +1118,8 @@
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Stretch",
@@ -895,8 +1151,8 @@
       "location": "Bengaluru, Karnataka, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 106.35682476944444,
+      "posted": "5 days ago",
+      "age_hours": 122.54606346777777,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -927,8 +1183,8 @@
       "location": "Bangalore, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "5 days ago",
-      "age_hours": 135.1063833763889,
+      "posted": "6 days ago",
+      "age_hours": 151.29569411444444,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -953,46 +1209,14 @@
       ]
     },
     {
-      "uid": "28aa424b",
-      "title": "Software Engineer",
-      "company": "Texas Instruments",
-      "location": "Bengaluru, Karnataka, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "matched_keywords": [
-        "software engineer"
-      ],
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
       "uid": "a692b1af",
       "title": "Data Center Technician (DCO), Data Center Operations",
       "company": "Amazon",
       "location": "Mumbai, Maharashtra, IND",
       "loc_tier": "India",
       "is_remote": false,
-      "posted": "4 days ago",
-      "age_hours": 96.0,
+      "posted": "5 days ago",
+      "age_hours": 120.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
