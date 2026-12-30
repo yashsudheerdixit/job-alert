@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:43:54.696241+00:00",
+  "updated_at": "2026-12-30T21:09:42.884997+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,47 +14,19 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 4,
-    "fresh_48h": 2,
-    "fresh_72h": 2,
+    "total": 2,
+    "fresh_48h": 1,
+    "fresh_72h": 1,
     "remote": 0,
     "by_lane": {
-      "A": 2,
+      "A": 1,
       "B": 0,
       "C": 0,
       "D": 0,
-      "E": 2
+      "E": 1
     }
   },
   "top5_apply_first": [
-    {
-      "uid": "4ad6b9c5",
-      "title": "AI Model Optimization Engineer",
-      "company": "Intel",
-      "location": "India, Bangalore",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
     {
       "uid": "bb642b82",
       "title": "Application Software Engineer 1",
@@ -110,69 +82,9 @@
           "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
         }
       ]
-    },
-    {
-      "uid": "183a8d52",
-      "title": "Infrastructure Devops Platform Engineer",
-      "company": "Intel",
-      "location": "India, Bangalore",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Infrastructure-Devops-Platform-Engineer_JR0290379",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "FRR Config Drift Agent",
-          "slug": "netconf-config-drift-agent",
-          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
-        }
-      ]
     }
   ],
   "jobs": [
-    {
-      "uid": "4ad6b9c5",
-      "title": "AI Model Optimization Engineer",
-      "company": "Intel",
-      "location": "India, Bangalore",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "ai engineer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
     {
       "uid": "bb642b82",
       "title": "Application Software Engineer 1",
@@ -202,39 +114,6 @@
           "name": "SignalScout",
           "slug": "ai-prospect-discovery",
           "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "183a8d52",
-      "title": "Infrastructure Devops Platform Engineer",
-      "company": "Intel",
-      "location": "India, Bangalore",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Realistic",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Infrastructure-Devops-Platform-Engineer_JR0290379",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + FRR Config Drift Agent)",
-      "matched_keywords": [
-        "infrastructure engineer",
-        "devops"
-      ],
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "FRR Config Drift Agent",
-          "slug": "netconf-config-drift-agent",
-          "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
         }
       ]
     },
