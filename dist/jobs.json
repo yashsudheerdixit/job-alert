@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:48:18.347712+00:00",
+  "updated_at": "2026-12-30T12:00:35.082286+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,16 +14,16 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 9,
+    "total": 4,
     "fresh_48h": 2,
     "fresh_72h": 2,
     "remote": 0,
     "by_lane": {
-      "A": 4,
+      "A": 2,
       "B": 0,
       "C": 0,
       "D": 0,
-      "E": 5
+      "E": 2
     }
   },
   "top5_apply_first": [
@@ -33,8 +33,8 @@
       "company": "Intel",
       "location": "India, Bangalore",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -61,8 +61,8 @@
       "company": "Oracle",
       "location": "India | BENGALURU, KARNATAKA, India",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -89,8 +89,8 @@
       "company": "Amazon",
       "location": "Hyderabad, Telangana, IND",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -117,8 +117,8 @@
       "company": "Intel",
       "location": "India, Bangalore",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -138,34 +138,6 @@
           "url": "https://github.com/yashsudheerdixit/netconf-config-drift-agent"
         }
       ]
-    },
-    {
-      "uid": "d7ac3dad",
-      "title": "Specialist Sales Engineer, Cloud (India)",
-      "company": "Rubrik",
-      "location": "Bengaluru, India",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 146.4639986138889,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + C++20 LPM Engine)",
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        }
-      ]
     }
   ],
   "jobs": [
@@ -176,8 +148,8 @@
       "location": "India, Bangalore",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "today",
-      "age_hours": 0.0,
+      "posted": "yesterday",
+      "age_hours": 24.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -208,8 +180,8 @@
       "location": "India | BENGALURU, KARNATAKA, India",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "yesterday",
-      "age_hours": 24.0,
+      "posted": "2 days ago",
+      "age_hours": 48.0,
       "is_fresh_72h": true,
       "freshness_flag": "fresh_48h",
       "band": "Realistic",
@@ -240,8 +212,8 @@
       "location": "India, Bangalore",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Realistic",
@@ -273,8 +245,8 @@
       "location": "Hyderabad, Telangana, IND",
       "loc_tier": "BLR / Pune / Hyd / NCR",
       "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 144.0,
+      "posted": "7 days ago",
+      "age_hours": 168.0,
       "is_fresh_72h": false,
       "freshness_flag": "older_72h_quick_apply",
       "band": "Stretch",
@@ -295,166 +267,6 @@
           "name": "Linux TCP Fault Lab",
           "slug": "linux-tcp-fault-diagnostics",
           "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        }
-      ]
-    },
-    {
-      "uid": "d7ac3dad",
-      "title": "Specialist Sales Engineer, Cloud (India)",
-      "company": "Rubrik",
-      "location": "Bengaluru, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 146.4639986138889,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (K3s Telemetry Lab + C++20 LPM Engine)",
-      "matched_keywords": [
-        "cloud engineer"
-      ],
-      "repos": [
-        {
-          "name": "K3s Telemetry Lab",
-          "slug": "k3s-linux-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/k3s-linux-telemetry-lab"
-        },
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
-        }
-      ]
-    },
-    {
-      "uid": "0882b13b",
-      "title": "Data and AI Engineer",
-      "company": "Google",
-      "location": "Hyderabad, Telangana, India | Bengaluru, Karnataka, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 148.1896239236111,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + SignalScout + HybridRAG Bench",
-      "matched_keywords": [
-        "ai engineer"
-      ],
-      "repos": [
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        },
-        {
-          "name": "HybridRAG Bench",
-          "slug": "rag-eval-bench",
-          "url": "https://github.com/yashsudheerdixit/rag-eval-bench"
-        }
-      ]
-    },
-    {
-      "uid": "a0a3ddca",
-      "title": "Software Engineer, Knowledge Catalog Data Products",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "6 days ago",
-      "age_hours": 149.1646239361111,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/118668749489218246-software-engineer-knowledge-catalog-data-products",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "matched_keywords": [
-        "software engineer"
-      ],
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "db820dd5",
-      "title": "Quality Auditor, NOC Vigil",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10636041/quality-auditor-noc-vigil",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
-      "matched_keywords": [
-        "noc"
-      ],
-      "repos": [
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        },
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        }
-      ]
-    },
-    {
-      "uid": "f4d16829",
-      "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
-      "company": "Amazon",
-      "location": "Mumbai, Maharashtra, IND",
-      "loc_tier": "India",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (Linux TCP Fault Lab + C++20 LPM Engine)",
-      "matched_keywords": [
-        "data center"
-      ],
-      "repos": [
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        },
-        {
-          "name": "C++20 LPM Engine",
-          "slug": "cpp-packet-lpm-engine",
-          "url": "https://github.com/yashsudheerdixit/cpp-packet-lpm-engine"
         }
       ]
     }
