@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-job-alert
+  cancel-in-progress: false
+
 jobs:
   scan-and-publish:
     runs-on: ubuntu-latest
@@ -32,6 +36,7 @@ jobs:
           git add jobs.json dist/
           if ! git diff --cached --quiet; then
             git commit -m "chore(jobs): update Split A jobs.json and dashboard"
+            git pull --rebase -X theirs origin main
             git push
           else
             echo "No changes to jobs.json or dist/."
