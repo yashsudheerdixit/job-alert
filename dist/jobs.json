@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:10:22.286051+00:00",
+  "updated_at": "2026-12-31T12:30:16.575330+00:00",
   "candidate": {
     "name": "Yash Sudheer Dixit",
     "education": "B.Tech CSE (AI), G.H. Raisoni College of Engineering (GHRCE), Nagpur (June 2026) | 7.26 CGPA (~65.1%) | XII: 75.67% | X: 71.66%",
@@ -14,140 +14,18 @@
   },
   "summary": "Software Engineer roles, fresher (0-1 year / new grad / nats), in india, remote, posted in the last 7 days.",
   "counts": {
-    "total": 2,
-    "fresh_48h": 1,
-    "fresh_72h": 1,
+    "total": 0,
+    "fresh_48h": 0,
+    "fresh_72h": 0,
     "remote": 0,
     "by_lane": {
-      "A": 1,
+      "A": 0,
       "B": 0,
       "C": 0,
       "D": 0,
-      "E": 1
+      "E": 0
     }
   },
-  "top5_apply_first": [
-    {
-      "uid": "bb642b82",
-      "title": "Application Software Engineer 1",
-      "company": "Oracle",
-      "location": "India | BENGALURU, KARNATAKA, India",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "5f6155b9",
-      "title": "Quality Audit Representative, NOC Vigil",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
-      "repos": [
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        },
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        }
-      ]
-    }
-  ],
-  "jobs": [
-    {
-      "uid": "bb642b82",
-      "title": "Application Software Engineer 1",
-      "company": "Oracle",
-      "location": "India | BENGALURU, KARNATAKA, India",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "2 days ago",
-      "age_hours": 48.0,
-      "is_fresh_72h": true,
-      "freshness_flag": "fresh_48h",
-      "band": "Realistic",
-      "resume_tag": "Resume A",
-      "resume_pdf": "yash_dixit_master_a_fullstack_ai_sde_resume.pdf",
-      "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
-      "why_you_fit": "6-mo SS Infotech Full-Stack internship + NightReel + SignalScout",
-      "matched_keywords": [
-        "software engineer"
-      ],
-      "repos": [
-        {
-          "name": "NightReel",
-          "slug": "nightreel",
-          "url": "https://github.com/yashsudheerdixit/nightreel"
-        },
-        {
-          "name": "SignalScout",
-          "slug": "ai-prospect-discovery",
-          "url": "https://github.com/yashsudheerdixit/ai-prospect-discovery"
-        }
-      ]
-    },
-    {
-      "uid": "5f6155b9",
-      "title": "Quality Audit Representative, NOC Vigil",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "loc_tier": "BLR / Pune / Hyd / NCR",
-      "is_remote": false,
-      "posted": "7 days ago",
-      "age_hours": 168.0,
-      "is_fresh_72h": false,
-      "freshness_flag": "older_72h_quick_apply",
-      "band": "Stretch",
-      "resume_tag": "Resume E",
-      "resume_pdf": "yash_dixit_master_e_systems_networking_infra_resume.pdf",
-      "apply_url": "https://www.amazon.jobs/en/jobs/10634076/quality-audit-representative-noc-vigil",
-      "why_you_fit": "C++20 LPM, BGP/OSPF, Linux netns & K3s labs (L3 Routing Telemetry Lab + Linux TCP Fault Lab)",
-      "matched_keywords": [
-        "noc"
-      ],
-      "repos": [
-        {
-          "name": "L3 Routing Telemetry Lab",
-          "slug": "l3-routing-telemetry-lab",
-          "url": "https://github.com/yashsudheerdixit/l3-routing-telemetry-lab"
-        },
-        {
-          "name": "Linux TCP Fault Lab",
-          "slug": "linux-tcp-fault-diagnostics",
-          "url": "https://github.com/yashsudheerdixit/linux-tcp-fault-diagnostics"
-        }
-      ]
-    }
-  ]
+  "top5_apply_first": [],
+  "jobs": []
 }
